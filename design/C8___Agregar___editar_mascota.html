@@ -1,0 +1,400 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Agregar / editar mascota · Clínica Veterinaria</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#b47858",
+            "primary-fixed-dim": "#afc8f2",
+            "on-secondary-fixed": "#001d32",
+            "secondary-fixed": "#cde5ff",
+            "primary": "#000511",
+            "outline-variant": "#c4c6cf",
+            "background": "#faf9fc",
+            "surface-container-low": "#f4f3f6",
+            "danger": "#ba1a1a",
+            "inverse-surface": "#2f3033",
+            "on-tertiary-fixed-variant": "#6a3a20",
+            "on-tertiary-fixed": "#341100",
+            "on-surface": "#1a1c1e",
+            "primary-fixed": "#d5e3ff",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e9e7eb",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf9fc",
+            "secondary-container": "#8fc9ff",
+            "tertiary-container": "#381300",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#0e0200",
+            "secondary-fixed-dim": "#95ccff",
+            "surface": "#faf9fc",
+            "on-surface-variant": "#44474e",
+            "inverse-on-surface": "#f2f0f4",
+            "on-primary-fixed-variant": "#2f476b",
+            "warning": "#b26a00",
+            "on-secondary-container": "#035584",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "success": "#2e7d32",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcb",
+            "surface-dim": "#dbd9dd",
+            "info": "#0b6bcb",
+            "surface-container-highest": "#e3e2e5",
+            "on-primary-container": "#6f87ae",
+            "surface-tint": "#485f84",
+            "on-secondary-fixed-variant": "#004a75",
+            "surface-variant": "#e3e2e5",
+            "primary-container": "#001e40",
+            "tertiary-fixed-dim": "#fdb793",
+            "on-primary-fixed": "#001b3b",
+            "secondary": "#1f6393",
+            "outline": "#74777f",
+            "surface-container": "#efedf1",
+            "on-background": "#1a1c1e",
+            "inverse-primary": "#afc8f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "sans": ["Inter", "sans-serif"],
+            "label-sm": ["Inter", "sans-serif"],
+            "headline-sm": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "headline-md": ["Inter", "sans-serif"],
+            "label-lg": ["Inter", "sans-serif"],
+            "headline-xl": ["Inter", "sans-serif"],
+            "body-sm": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-lg": ["Inter", "sans-serif"]
+          },
+          "fontSize": {
+            "label-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "600" }],
+            "headline-sm": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "600" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "700" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "400" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .card-elevation-1 {
+      box-shadow: 0 1px 3px rgba(0, 28, 61, 0.08);
+    }
+    .focus-ring:focus {
+      outline: none;
+      border-color: #000511;
+      border-width: 2px;
+      box-shadow: 0 0 0 3px rgba(0, 30, 64, 0.16);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen">
+<!-- SideNavBar (260px fixed left) -->
+<aside class="fixed left-0 top-0 bottom-0 w-[260px] bg-primary-container dark:bg-primary z-30" style="background-color: rgb(0, 51, 102);">
+<div class="flex flex-col justify-between h-full px-4 py-6">
+<div class="space-y-8">
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2">
+<div class="w-10 h-10 rounded-lg bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="pets">pets</span>
+</div>
+<div class="min-w-0">
+<p class="text-headline-sm font-headline-sm text-on-primary dark:text-inverse-on-surface truncate">Clínica Veterinaria</p>
+<p class="text-body-sm font-body-sm text-on-primary-container">Portal del cliente</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Navegación principal" class="space-y-1.5">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-label-lg font-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="home">home</span>
+<span>Inicio</span>
+</a>
+<a aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-label-lg font-label-lg bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="pets" style="font-variation-settings: &#39;FILL&#39; 1;">pets</span>
+<span>Mis mascotas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-label-lg font-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="calendar_add_on">calendar_add_on</span>
+<span>Reservar cita</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-label-lg font-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="event_note">event_note</span>
+<span>Mis citas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-label-lg font-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="payments">payments</span>
+<span>Pagos</span>
+</a>
+</nav>
+</div>
+<!-- Clinical Support Footer -->
+<div class="px-3 py-3 rounded-lg bg-surface-container-lowest/10 text-on-primary">
+<p class="text-label-sm font-label-sm text-secondary-fixed">Atención clínica 24/7</p>
+<p class="text-body-sm font-body-sm text-on-primary/80 mt-0.5">Urgencias: +52 55 4120 8890</p>
+</div>
+</div>
+</aside>
+<!-- Main Shell Wrapper -->
+<div class="pl-[260px] min-h-screen flex flex-col">
+<!-- TopNavBar (64px) -->
+<header class="sticky top-0 z-20 bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-8 h-16">
+<div class="flex items-center gap-3">
+<span class="text-headline-md font-headline-md text-primary dark:text-inverse-primary tracking-tight">Clínica Veterinaria</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" type="button">
+<img class="w-7 h-7 rounded-full object-cover border border-outline-variant" data-alt="Retrato profesional de una persona tutora de mascota en un entorno luminoso y clínico con estética moderna, iluminación suave natural y tonos azul marino y blanco." src="https://lh3.googleusercontent.com/aida/ALJJyrA3uoohwykWcGdaiPEdD2O40BPe-ha_98fsWOnGwC5MSNo3qVPy7wBmfaP6RTIMr73HdQuJxTsYir3hMVxAHO5YnV7RfJQT58R9G5q1CDDI-nO1kKokZ-X4hl75_drmHhtGDu4t7F2zket_3wCka4lmo4jr55igeGKX7OmeoEFsI1_PNldcaAJ0qyFxsheKNxcWRu_-CQRhJIpl42bPhY5DXYKLbg9MwGlIpetk1b5fRMI" data-stitch-original-src="05cfcddc16e8560a===../../assets/70a322478bab27df59562c406d2d988ead1b484e3b5eb94067c94d801eb4c743.jpg">
+<span>Perfil</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg text-label-lg font-label-lg text-primary dark:text-inverse-primary hover:bg-surface-container dark:hover:bg-surface-container-high transition-all duration-150" type="button">
+            Cerrar sesión
+          </button>
+</div>
+</div>
+</header>
+<!-- Main Content Area (max-w 1200px, 32px margins) -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-8 py-8">
+<!-- Page Header & Breadcrumb -->
+<div class="mb-8">
+<nav aria-label="Ruta de navegación" class="flex items-center gap-2 text-body-sm font-body-sm text-on-surface-variant mb-2">
+<a class="hover:text-primary transition-colors" href="#">Mis mascotas</a>
+<span class="material-symbols-outlined text-[16px]" data-icon="chevron_right">chevron_right</span>
+<span class="text-on-surface font-label-sm">Agregar / editar mascota</span>
+</nav>
+<div class="flex items-center justify-between gap-4">
+<div>
+<h1 class="text-headline-xl font-headline-xl text-on-surface">Agregar / editar mascota</h1>
+<p class="text-body-md font-body-md text-on-surface-variant mt-1">Completa la ficha clínica básica de tu mascota para agilizar sus consultas y seguimiento médico.</p>
+</div>
+<a class="inline-flex items-center gap-2 h-10 px-4 rounded-lg border border-outline text-label-lg font-label-lg text-primary hover:bg-surface-container transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_back">arrow_back</span>
+<span>Volver a Mis mascotas</span>
+</a>
+</div>
+</div>
+<!-- Main Form Card (#ffffff, 12px radius, 24px padding) -->
+<form class="bg-surface-container-lowest rounded-xl p-6 card-elevation-1 space-y-8" id="pet-form" onsubmit="return handleSave(event)">
+<!-- Section 1: Identificación del paciente -->
+<section class="space-y-5">
+<div class="border-b border-outline-variant pb-3">
+<h2 class="text-headline-md font-headline-md text-on-surface">Identificación del paciente</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">Datos principales para el expediente clínico.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- nombrePaciente -->
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface mb-1.5" for="nombrePaciente">
+                Nombre del paciente <span class="text-danger">*</span>
+</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest text-body-md font-body-md text-on-surface focus-ring transition-all duration-150" id="nombrePaciente" name="nombrePaciente" placeholder="Ej. Max, Luna, Milo" required type="text">
+</div>
+<!-- especie (texto libre con sugerencias, no desplegable cerrado) -->
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface mb-1.5" for="especie">
+                Especie <span class="text-danger">*</span>
+</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest text-body-md font-body-md text-on-surface focus-ring transition-all duration-150" id="especie" list="especies-sugerencias" name="especie" placeholder="Escribe o selecciona una sugerencia (ej. Canino)" required type="text">
+<datalist id="especies-sugerencias">
+<option value="Canino">
+</option><option value="Felino">
+</option><option value="Ave">
+</option><option value="Conejo">
+</option><option value="Hurón">
+</option><option value="Reptil">
+</option></datalist>
+<div class="flex flex-wrap items-center gap-1.5 mt-2">
+<span class="text-body-sm font-body-sm text-on-surface-variant mr-1">Sugerencias:</span>
+<button class="px-2.5 py-0.5 rounded bg-surface-container text-label-sm font-label-sm text-on-surface-variant hover:bg-secondary-container hover:text-on-secondary-container transition-colors" onclick="setSpecies(&#39;Canino&#39;)" type="button">Canino</button>
+<button class="px-2.5 py-0.5 rounded bg-surface-container text-label-sm font-label-sm text-on-surface-variant hover:bg-secondary-container hover:text-on-secondary-container transition-colors" onclick="setSpecies(&#39;Felino&#39;)" type="button">Felino</button>
+<button class="px-2.5 py-0.5 rounded bg-surface-container text-label-sm font-label-sm text-on-surface-variant hover:bg-secondary-container hover:text-on-secondary-container transition-colors" onclick="setSpecies(&#39;Ave&#39;)" type="button">Ave</button>
+<button class="px-2.5 py-0.5 rounded bg-surface-container text-label-sm font-label-sm text-on-surface-variant hover:bg-secondary-container hover:text-on-secondary-container transition-colors" onclick="setSpecies(&#39;Conejo&#39;)" type="button">Conejo</button>
+</div>
+</div>
+<!-- raza -->
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface mb-1.5" for="raza">
+                Raza
+              </label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest text-body-md font-body-md text-on-surface focus-ring transition-all duration-150" id="raza" name="raza" placeholder="Ej. Golden Retriever, Mestizo, Siamés" type="text">
+</div>
+<!-- fechaNacimiento -->
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface mb-1.5" for="fechaNacimiento">
+                Fecha de nacimiento
+              </label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest text-body-md font-body-md text-on-surface focus-ring transition-all duration-150" id="fechaNacimiento" name="fechaNacimiento" type="date">
+</div>
+<!-- pesoKg -->
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface mb-1.5" for="pesoKg">
+                Peso (kg)
+              </label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest text-body-md font-body-md text-on-surface focus-ring transition-all duration-150" id="pesoKg" min="0" name="pesoKg" placeholder="Ej. 14.5" step="0.1" type="number">
+</div>
+<!-- sexo (selector cerrado: "Macho" o "Hembra") -->
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface mb-1.5" for="sexo">
+                Sexo <span class="text-danger">*</span>
+</label>
+<select class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest text-body-md font-body-md text-on-surface focus-ring transition-all duration-150" id="sexo" name="sexo" required>
+<option disabled selected value>Selecciona una opción</option>
+<option value="Macho">Macho</option>
+<option value="Hembra">Hembra</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Section 2: Características físicas y registro -->
+<section class="space-y-5">
+<div class="border-b border-outline-variant pb-3">
+<h2 class="text-headline-md font-headline-md text-on-surface">Características físicas y registro</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">Información de identificación visual y estado reproductivo.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- color -->
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface mb-1.5" for="color">
+                Color
+              </label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest text-body-md font-body-md text-on-surface focus-ring transition-all duration-150" id="color" name="color" placeholder="Ej. Dorado, Blanco con manchas negras" type="text">
+</div>
+<!-- microchip -->
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface mb-1.5" for="microchip">
+                Microchip
+              </label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest text-body-md font-body-md text-on-surface focus-ring transition-all duration-150" id="microchip" name="microchip" placeholder="Número de 15 dígitos (opcional)" type="text">
+</div>
+<!-- esterilizado (Sí / No / No registrado) -->
+<div class="md:col-span-2">
+<span class="block text-label-lg font-label-lg text-on-surface mb-2">Esterilizado</span>
+<div class="flex flex-wrap items-center gap-6">
+<label class="inline-flex items-center gap-2 cursor-pointer">
+<input class="w-4 h-4 text-primary border-outline focus:ring-primary" name="esterilizado" type="radio" value="Sí">
+<span class="text-body-md font-body-md text-on-surface">Sí</span>
+</label>
+<label class="inline-flex items-center gap-2 cursor-pointer">
+<input class="w-4 h-4 text-primary border-outline focus:ring-primary" name="esterilizado" type="radio" value="No">
+<span class="text-body-md font-body-md text-on-surface">No</span>
+</label>
+<label class="inline-flex items-center gap-2 cursor-pointer">
+<input checked class="w-4 h-4 text-primary border-outline focus:ring-primary" name="esterilizado" type="radio" value="No registrado">
+<span class="text-body-md font-body-md text-on-surface">No registrado</span>
+</label>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Notas clínicas -->
+<section class="space-y-5">
+<div class="border-b border-outline-variant pb-3">
+<h2 class="text-headline-md font-headline-md text-on-surface">Notas clínicas</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">Antecedentes relevantes para el equipo veterinario.</p>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<!-- alergias -->
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface mb-1.5" for="alergias">
+                Alergias
+              </label>
+<textarea class="w-full px-3 py-2 rounded-lg border border-outline bg-surface-container-lowest text-body-md font-body-md text-on-surface focus-ring transition-all duration-150" id="alergias" name="alergias" placeholder="Indica alergias a medicamentos, alimentos o factores ambientales (opcional)" rows="2"></textarea>
+</div>
+<!-- senasParticulares -->
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface mb-1.5" for="senasParticulares">
+                Señas particulares
+              </label>
+<textarea class="w-full px-3 py-2 rounded-lg border border-outline bg-surface-container-lowest text-body-md font-body-md text-on-surface focus-ring transition-all duration-150" id="senasParticulares" name="senasParticulares" placeholder="Cicatrices, lunares, collar identificador u otras características distintivas" rows="2"></textarea>
+</div>
+</div>
+</section>
+<!-- Form Actions -->
+<div class="flex items-center justify-end gap-3 pt-4 border-t border-outline-variant">
+<button class="h-10 px-5 rounded-lg border border-outline bg-transparent text-label-lg font-label-lg text-primary hover:bg-surface-container transition-all duration-150" onclick="window.history.back()" type="button">
+            Cancelar
+          </button>
+<button class="h-10 px-6 rounded-lg bg-primary text-on-primary text-label-lg font-label-lg hover:bg-primary-container transition-all duration-150" type="submit">
+            Guardar mascota
+          </button>
+</div>
+</form>
+<!-- Separate Danger Section: Dar de baja mascota -->
+<section class="mt-8 bg-surface-container-lowest rounded-xl p-6 card-elevation-1 border border-error-container">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="space-y-1">
+<div class="flex items-center gap-2 text-danger">
+<span class="material-symbols-outlined text-[20px]" data-icon="warning">warning</span>
+<h2 class="text-headline-sm font-headline-sm">Dar de baja mascota</h2>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant">
+              Esta acción es destructiva y archivará el perfil de la mascota en tu portal. El historial clínico previo se conservará únicamente para fines legales de la clínica, pero no podrás agendar nuevas citas para este paciente.
+            </p>
+</div>
+<button class="shrink-0 h-10 px-5 rounded-lg bg-danger text-on-error text-label-lg font-label-lg hover:opacity-90 transition-all duration-150" onclick="confirmArchive()" type="button">
+            Dar de baja mascota
+          </button>
+</div>
+</section>
+</main>
+</div>
+<script>
+    function setSpecies(value) {
+      const input = document.getElementById('especie');
+      input.value = value;
+      input.focus();
+    }
+
+    function handleSave(event) {
+      event.preventDefault();
+      const nombre = document.getElementById('nombrePaciente').value.trim();
+      alert('Mascota "' + (nombre || 'Sin nombre') + '" guardada correctamente.');
+      return false;
+    }
+
+    function confirmArchive() {
+      const confirmed = confirm('¿Estás seguro de que deseas dar de baja a esta mascota? Esta acción no se puede deshacer desde el portal.');
+      if (confirmed) {
+        alert('La mascota ha sido dada de baja.');
+      }
+    }
+  </script>
+</body></html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Crear cuenta · Clínica Veterinaria</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#b47858",
+            "primary-fixed-dim": "#afc8f2",
+            "on-secondary-fixed": "#001d32",
+            "secondary-fixed": "#cde5ff",
+            "primary": "#000511",
+            "outline-variant": "#c4c6cf",
+            "background": "#faf9fc",
+            "surface-container-low": "#f4f3f6",
+            "danger": "#ba1a1a",
+            "inverse-surface": "#2f3033",
+            "on-tertiary-fixed-variant": "#6a3a20",
+            "on-tertiary-fixed": "#341100",
+            "on-surface": "#1a1c1e",
+            "primary-fixed": "#d5e3ff",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e9e7eb",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf9fc",
+            "secondary-container": "#8fc9ff",
+            "tertiary-container": "#381300",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#0e0200",
+            "secondary-fixed-dim": "#95ccff",
+            "surface": "#faf9fc",
+            "on-surface-variant": "#44474e",
+            "inverse-on-surface": "#f2f0f4",
+            "on-primary-fixed-variant": "#2f476b",
+            "warning": "#b26a00",
+            "on-secondary-container": "#035584",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "success": "#2e7d32",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcb",
+            "surface-dim": "#dbd9dd",
+            "info": "#0b6bcb",
+            "surface-container-highest": "#e3e2e5",
+            "on-primary-container": "#6f87ae",
+            "surface-tint": "#485f84",
+            "on-secondary-fixed-variant": "#004a75",
+            "surface-variant": "#e3e2e5",
+            "primary-container": "#001e40",
+            "tertiary-fixed-dim": "#fdb793",
+            "on-primary-fixed": "#001b3b",
+            "secondary": "#1f6393",
+            "outline": "#74777f",
+            "surface-container": "#efedf1",
+            "on-background": "#1a1c1e",
+            "inverse-primary": "#afc8f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "sans": ["Inter", "sans-serif"],
+            "label-sm": ["Inter", "sans-serif"],
+            "headline-sm": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "headline-md": ["Inter", "sans-serif"],
+            "label-lg": ["Inter", "sans-serif"],
+            "headline-xl": ["Inter", "sans-serif"],
+            "body-sm": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-lg": ["Inter", "sans-serif"]
+          },
+          "fontSize": {
+            "label-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "600" }],
+            "headline-sm": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "600" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "700" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "400" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+    .elevation-1 {
+      box-shadow: 0 1px 3px rgba(0, 28, 61, 0.08);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md min-h-screen flex flex-col justify-between antialiased">
+<main class="flex-1 flex flex-col items-center justify-center px-margin py-space-xl">
+<div class="w-full max-w-[560px]">
+<!-- Identidad de marca -->
+<div class="flex flex-col items-center text-center mb-space-lg">
+<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary flex items-center justify-center mb-space-sm elevation-1">
+<span class="material-symbols-outlined text-[24px]" data-icon="pets">pets</span>
+</div>
+<span class="font-headline-md text-headline-md text-primary-container tracking-tight">Clínica Veterinaria</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Portal del cliente</span>
+</div>
+<!-- Tarjeta principal de registro -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg elevation-1 border border-outline-variant/60">
+<header class="mb-space-lg">
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Crear cuenta</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Completa tus datos para registrar tu cuenta de tutor y gestionar el cuidado de tus mascotas.
+          </p>
+</header>
+<form class="space-y-space-md" id="register-form" novalidate>
+<!-- Nombre completo -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="full-name">
+              Nombre completo
+            </label>
+<input autocomplete="name" class="w-full h-10 px-3 rounded-lg bg-surface-container-lowest border border-outline text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/60 focus:border-2 focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 focus:outline-none transition-colors duration-150" id="full-name" name="full_name" placeholder="Ej. María Fernanda López García" required type="text">
+</div>
+<!-- Correo electrónico y Teléfono en dos columnas en escritorio -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="email">
+                Correo electrónico
+              </label>
+<input autocomplete="email" class="w-full h-10 px-3 rounded-lg bg-surface-container-lowest border border-outline text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/60 focus:border-2 focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 focus:outline-none transition-colors duration-150" id="email" name="email" placeholder="nombre@correo.com" required type="email">
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="phone">
+                Teléfono (10 dígitos)
+              </label>
+<input autocomplete="tel" class="w-full h-10 px-3 rounded-lg bg-surface-container-lowest border border-outline text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/60 focus:border-2 focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 focus:outline-none transition-colors duration-150" id="phone" inputmode="numeric" maxlength="10" name="phone" pattern="[0-9]{10}" placeholder="5512345678" required type="tel">
+</div>
+</div>
+<!-- Contraseña y Confirmar contraseña -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="password">
+                Contraseña
+              </label>
+<div class="relative">
+<input autocomplete="new-password" class="w-full h-10 pl-3 pr-10 rounded-lg bg-surface-container-lowest border border-outline text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/60 focus:border-2 focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 focus:outline-none transition-colors duration-150" id="password" minlength="8" name="password" placeholder="Mínimo 8 caracteres" required type="password">
+<button aria-label="Mostrar u ocultar contraseña" class="absolute inset-y-0 right-0 px-3 flex items-center text-on-surface-variant hover:text-on-surface focus:outline-none" data-toggle-password="password" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="confirm-password">
+                Confirmar contraseña
+              </label>
+<div class="relative">
+<input autocomplete="new-password" class="w-full h-10 pl-3 pr-10 rounded-lg bg-surface-container-lowest border border-outline text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/60 focus:border-2 focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 focus:outline-none transition-colors duration-150" id="confirm-password" minlength="8" name="confirm_password" placeholder="Repite tu contraseña" required type="password">
+<button aria-label="Mostrar u ocultar confirmación de contraseña" class="absolute inset-y-0 right-0 px-3 flex items-center text-on-surface-variant hover:text-on-surface focus:outline-none" data-toggle-password="confirm-password" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Bloque dedicado con el texto completo legible del aviso de privacidad -->
+<div class="pt-space-xs">
+<div class="bg-surface-container-low border border-outline-variant rounded-lg p-space-md">
+<div class="flex items-center gap-space-sm mb-2">
+<span class="material-symbols-outlined text-[18px] text-primary-container" data-icon="shield_person">shield_person</span>
+<h2 class="font-label-lg text-label-lg text-on-surface">Aviso de privacidad</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Clínica Veterinaria, con domicilio en Av. Clínica Veterinaria 240, es responsable del tratamiento de tus datos personales. La información proporcionada (nombre completo, correo electrónico y teléfono) se utilizará exclusivamente para gestionar tu cuenta de tutor, programar y confirmar citas médicas para tus mascotas, emitir comprobantes de pago y mantener comunicación clínica oportuna. No compartimos tus datos con terceros sin tu consentimiento expreso, salvo obligación legal. Puedes ejercer tus derechos de acceso, rectificación, cancelación u oposición en cualquier momento desde tu perfil o escribiendo a privacidad@clinicalvet.com.</p>
+</div>
+</div>
+<!-- Casilla obligatoria de aceptación -->
+<div class="flex items-start gap-2.5 pt-1">
+<input class="mt-0.5 h-4 w-4 rounded border-outline text-primary-container focus:ring-2 focus:ring-primary-container/30 cursor-pointer" id="accept-privacy" name="accept_privacy" required type="checkbox">
+<label class="font-body-md text-body-md text-on-surface cursor-pointer select-none" for="accept-privacy">
+              Acepto el aviso de privacidad
+              <a class="text-secondary font-label-lg text-label-lg hover:underline ml-1" href="/privacidad">
+                (ver aviso completo)
+              </a>
+</label>
+</div>
+<!-- Mensaje de validación -->
+<div class="hidden rounded-lg px-3 py-2 bg-error-container text-on-error-container font-body-sm text-body-sm" id="form-feedback" role="alert"></div>
+<!-- Botón primario -->
+<div class="pt-space-xs">
+<button class="w-full h-10 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-primary-container/40 focus:ring-offset-2 transition-all duration-150 flex items-center justify-center gap-space-sm" type="submit">
+<span>Crear cuenta</span>
+</button>
+</div>
+</form>
+<!-- Enlace a inicio de sesión -->
+<div class="mt-space-lg pt-space-md border-t border-outline-variant/60 text-center">
+<p class="font-body-md text-body-md text-on-surface-variant">
+            ¿Ya tienes cuenta?
+            <a class="font-label-lg text-label-lg text-secondary hover:underline ml-1" href="/auth/login">
+              Inicia sesión
+            </a>
+</p>
+</div>
+</section>
+</div>
+</main>
+<footer class="py-space-md text-center">
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2026 Clínica Veterinaria · Atención médica veterinaria de alta precisión</p>
+</footer>
+<script>
+    document.querySelectorAll('[data-toggle-password]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const targetId = button.getAttribute('data-toggle-password');
+        const input = document.getElementById(targetId);
+        const icon = button.querySelector('.material-symbols-outlined');
+        if (!input || !icon) return;
+
+        const isPassword = input.type === 'password';
+        input.type = isPassword ? 'text' : 'password';
+        icon.textContent = isPassword ? 'visibility_off' : 'visibility';
+      });
+    });
+
+    const phoneInput = document.getElementById('phone');
+    if (phoneInput) {
+      phoneInput.addEventListener('input', (e) => {
+        e.target.value = e.target.value.replace(/\D/g, '').slice(0, 10);
+      });
+    }
+
+    const form = document.getElementById('register-form');
+    const feedback = document.getElementById('form-feedback');
+    if (form && feedback) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        feedback.classList.add('hidden');
+
+        const password = document.getElementById('password').value;
+        const confirmPassword = document.getElementById('confirm-password').value;
+        const phone = document.getElementById('phone').value;
+        const accepted = document.getElementById('accept-privacy').checked;
+
+        if (phone.length !== 10) {
+          feedback.textContent = 'El número de teléfono debe contener exactamente 10 dígitos.';
+          feedback.classList.remove('hidden');
+          return;
+        }
+
+        if (password !== confirmPassword) {
+          feedback.textContent = 'Las contraseñas no coinciden. Verifica ambos campos.';
+          feedback.classList.remove('hidden');
+          return;
+        }
+
+        if (!accepted) {
+          feedback.textContent = 'Debes aceptar el aviso de privacidad para continuar.';
+          feedback.classList.remove('hidden');
+          return;
+        }
+
+        feedback.classList.remove('bg-error-container', 'text-on-error-container');
+        feedback.classList.add('bg-secondary-fixed', 'text-on-secondary-fixed');
+        feedback.textContent = 'Cuenta validada correctamente. Redirigiendo al portal...';
+        feedback.classList.remove('hidden');
+      });
+    }
+  </script>
+</body></html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Detalle de comprobante — Clinical Veterinary Precision</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#b47858",
+            "primary-fixed-dim": "#afc8f2",
+            "on-secondary-fixed": "#001d32",
+            "secondary-fixed": "#cde5ff",
+            "primary": "#000511",
+            "outline-variant": "#c4c6cf",
+            "background": "#faf9fc",
+            "surface-container-low": "#f4f3f6",
+            "danger": "#ba1a1a",
+            "inverse-surface": "#2f3033",
+            "on-tertiary-fixed-variant": "#6a3a20",
+            "on-tertiary-fixed": "#341100",
+            "on-surface": "#1a1c1e",
+            "primary-fixed": "#d5e3ff",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e9e7eb",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf9fc",
+            "secondary-container": "#8fc9ff",
+            "tertiary-container": "#381300",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#0e0200",
+            "secondary-fixed-dim": "#95ccff",
+            "surface": "#faf9fc",
+            "on-surface-variant": "#44474e",
+            "inverse-on-surface": "#f2f0f4",
+            "on-primary-fixed-variant": "#2f476b",
+            "warning": "#b26a00",
+            "on-secondary-container": "#035584",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "success": "#2e7d32",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcb",
+            "surface-dim": "#dbd9dd",
+            "info": "#0b6bcb",
+            "surface-container-highest": "#e3e2e5",
+            "on-primary-container": "#6f87ae",
+            "surface-tint": "#485f84",
+            "on-secondary-fixed-variant": "#004a75",
+            "surface-variant": "#e3e2e5",
+            "primary-container": "#001e40",
+            "tertiary-fixed-dim": "#fdb793",
+            "on-primary-fixed": "#001b3b",
+            "secondary": "#1f6393",
+            "outline": "#74777f",
+            "surface-container": "#efedf1",
+            "on-background": "#1a1c1e",
+            "inverse-primary": "#afc8f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "sans": ["Inter", "sans-serif"],
+            "label-sm": ["Inter", "sans-serif"],
+            "headline-sm": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "headline-md": ["Inter", "sans-serif"],
+            "label-lg": ["Inter", "sans-serif"],
+            "headline-xl": ["Inter", "sans-serif"],
+            "body-sm": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-lg": ["Inter", "sans-serif"]
+          },
+          "fontSize": {
+            "label-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "600" }],
+            "headline-sm": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "600" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "700" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "400" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      user-select: none;
+    }
+    @media print {
+      aside, header, .no-print {
+        display: none !important;
+      }
+      main {
+        padding-left: 0 !important;
+        padding-top: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-sans font-body-md text-body-md antialiased min-h-screen">
+<!-- SideNavBar (260px fixed left) -->
+<aside class="fixed left-0 top-0 bottom-0 w-[260px] bg-primary-container dark:bg-primary flex flex-col justify-between h-full px-4 py-6 z-30">
+<div class="flex flex-col gap-space-xl">
+<!-- Header / Brand -->
+<div class="flex items-center gap-3 px-2">
+<div class="w-10 h-10 rounded-lg bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="local_hospital">local_hospital</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-primary dark:text-inverse-on-surface truncate">Clínica Veterinaria</span>
+<span class="font-body-sm text-body-sm text-on-primary-container">Portal del cliente</span>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Navegación principal" class="flex flex-col gap-space-xs">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="home">home</span>
+<span>Inicio</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="pets">pets</span>
+<span>Mis mascotas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="calendar_add_on">calendar_add_on</span>
+<span>Reservar cita</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="event_note">event_note</span>
+<span>Mis citas</span>
+</a>
+<a aria-current="page" class="flex items-center gap-3 px-3 py-2.5 bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-lg transition-all duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="payments">payments</span>
+<span>Pagos</span>
+</a>
+</nav>
+</div>
+<!-- Bottom Clinic Info -->
+<div class="px-3 py-3 rounded-lg bg-primary/30 text-on-primary-container font-body-sm text-body-sm">
+<p class="font-label-sm text-label-sm text-on-primary mb-0.5">Atención al cliente</p>
+<p>Lun – Sáb · 08:00 a 20:00 h</p>
+</div>
+</aside>
+<!-- TopNavBar (64px) -->
+<header class="fixed top-0 left-[260px] right-0 h-16 bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none flex justify-between items-center px-8 z-20">
+<div class="flex items-center gap-3">
+<h1 class="font-headline-md text-headline-md font-bold tracking-tight text-primary dark:text-inverse-primary">Clínica Veterinaria</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150 font-label-lg text-label-lg" type="button">
+<img alt="Avatar del cliente" class="w-7 h-7 rounded-full object-cover bg-surface-container-high" data-alt="Retrato profesional de un tutor de mascotas en un entorno clínico luminoso y limpio, estilo corporativo moderno con iluminación suave y tonos azul marino y blanco." src="https://lh3.googleusercontent.com/aida/ALJJyrCqcEH4xwJq0cfcJ_o50VnzHJW4ZYZ2Ojn8GcG2TyapsWrZuBNTa0NIWCFFYShEhmT49UZlyYsIr_nYD5dNAXLpJP1UA6hB7QwI5lOPuEUkkneDsrvZlnftpn6sWwPlqE8yBn-f_xChHBqqT68JoB3Se8YmQuTN7KPvNDA1r_0eR6cBmFZ3TavTKquHDaSiH-_VBL7hkPn2Rc8tUqO7weQh23gEItL2hlNjNqfHL4-mpBKN" data-stitch-original-src="2ec72e2b1608ae92===../../assets/433c311b64b9a5a62e196c8df3e0f6c85bc0ef1f31240cd1485e4785d8242855.jpg">
+<span>Perfil</span>
+</button>
+<button class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150 font-label-lg text-label-lg" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="logout">logout</span>
+<span>Cerrar sesión</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="pl-[260px] pt-16 min-h-screen">
+<div class="max-w-[1200px] mx-auto px-margin py-space-xl">
+<!-- Page Header & Actions -->
+<div class="flex flex-wrap items-center justify-between gap-4 mb-space-lg no-print">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span>Pagos</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="chevron_right">chevron_right</span>
+<span class="text-on-surface font-label-sm text-label-sm">Detalle de comprobante</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Detalle de comprobante</h2>
+</div>
+<div class="flex items-center gap-3">
+<button class="h-10 px-4 rounded-lg border border-outline bg-transparent text-primary hover:bg-surface-container transition-all duration-150 flex items-center gap-2 font-label-lg text-label-lg" onclick="history.back()" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_back">arrow_back</span>
+<span>Volver</span>
+</button>
+<button class="h-10 px-5 rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-all duration-150 flex items-center gap-2 font-label-lg text-label-lg shadow-sm" onclick="window.print()" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span>
+<span>Descargar PDF</span>
+</button>
+</div>
+</div>
+<!-- Receipt Card -->
+<section class="max-w-[820px] mx-auto bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_1px_3px_rgba(0,28,61,0.08)] border border-outline-variant/40">
+<!-- Receipt Top Header: Folio & Date -->
+<div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-space-lg border-b border-outline-variant">
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wide">FOLIO DIGITAL</span>
+<div class="flex items-center gap-3">
+<span class="font-headline-lg text-headline-lg text-primary tracking-tight">FOL-2026-008492</span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span>
+<span>Pagado</span>
+</span>
+</div>
+</div>
+<div class="flex flex-col sm:items-end gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">FECHA Y HORA DE EMISIÓN</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">Viernes 2 de octubre de 2026 a las 10:30</span>
+</div>
+</div>
+<!-- Clinic & Client Details -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-lg py-space-lg border-b border-outline-variant">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-1">EMISOR</span>
+<p class="font-headline-sm text-headline-sm text-primary">Clínica Veterinaria</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Av. Paseo de la Reforma 450, Col. Juárez, Ciudad de México, C.P. 06600</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Tel: +52 55 4123 8900</p>
+</div>
+<div class="flex flex-col gap-1 sm:items-end sm:text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-1">MÉTODO DE PAGO</span>
+<p class="font-body-md text-body-md text-on-surface font-medium">Tarjeta de crédito terminación •••• 4821</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Autorización: 904218</p>
+</div>
+</div>
+<!-- Line Items Table -->
+<div class="py-space-lg border-b border-outline-variant">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-lg text-label-lg">
+<th class="py-3 px-4 rounded-l-lg">Concepto</th>
+<th class="py-3 px-4 text-center">Cant.</th>
+<th class="py-3 px-4 text-right rounded-r-lg">Importe</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/60 font-body-md text-body-md text-on-surface">
+<tr>
+<td class="py-3.5 px-4">
+<p class="font-medium text-on-surface">Consulta general veterinaria</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Paciente: Max (Golden Retriever)</p>
+</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">1</td>
+<td class="py-3.5 px-4 text-right font-medium">$550.00 MXN</td>
+</tr>
+<tr>
+<td class="py-3.5 px-4">
+<p class="font-medium text-on-surface">Vacuna antirrábica anual</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lote: VR-2026-114</p>
+</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">1</td>
+<td class="py-3.5 px-4 text-right font-medium">$320.00 MXN</td>
+</tr>
+<tr>
+<td class="py-3.5 px-4">
+<p class="font-medium text-on-surface">Perfil bioquímico básico</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Laboratorio clínico interno</p>
+</td>
+<td class="py-3.5 px-4 text-center text-on-surface-variant">1</td>
+<td class="py-3.5 px-4 text-right font-medium">$194.28 MXN</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Totals Breakdown (Right Aligned) -->
+<div class="pt-space-lg flex justify-end">
+<div class="w-full sm:w-72 flex flex-col gap-2.5">
+<div class="flex justify-between items-center font-body-md text-body-md text-on-surface-variant">
+<span>Subtotal</span>
+<span class="text-on-surface font-medium">$1,064.28 MXN</span>
+</div>
+<div class="flex justify-between items-center font-body-md text-body-md text-on-surface-variant">
+<span>IVA (16%)</span>
+<span class="text-on-surface font-medium">$170.28 MXN</span>
+</div>
+<div class="pt-2.5 mt-1 border-t border-outline-variant flex justify-between items-center">
+<span class="font-headline-sm text-headline-sm text-primary">Total</span>
+<span class="font-headline-lg text-headline-lg text-primary">$1,234.56 MXN</span>
+</div>
+</div>
+</div>
+<!-- Receipt Footer Note -->
+<div class="mt-space-xl pt-space-md border-t border-outline-variant/60 flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary" data-icon="receipt_long">receipt_long</span>
+<p>Este comprobante digital acredita el pago de los servicios veterinarios descritos. Para aclaraciones, comuníquese al teléfono de la clínica.</p>
+</div>
+</section>
+</div>
+</main>
+</body></html>

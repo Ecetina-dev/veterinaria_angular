@@ -1,0 +1,464 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Mis citas · Clínica Veterinaria</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#b47858",
+            "primary-fixed-dim": "#afc8f2",
+            "on-secondary-fixed": "#001d32",
+            "secondary-fixed": "#cde5ff",
+            "primary": "#000511",
+            "outline-variant": "#c4c6cf",
+            "background": "#faf9fc",
+            "surface-container-low": "#f4f3f6",
+            "danger": "#ba1a1a",
+            "inverse-surface": "#2f3033",
+            "on-tertiary-fixed-variant": "#6a3a20",
+            "on-tertiary-fixed": "#341100",
+            "on-surface": "#1a1c1e",
+            "primary-fixed": "#d5e3ff",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e9e7eb",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf9fc",
+            "secondary-container": "#8fc9ff",
+            "tertiary-container": "#381300",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#0e0200",
+            "secondary-fixed-dim": "#95ccff",
+            "surface": "#faf9fc",
+            "on-surface-variant": "#44474e",
+            "inverse-on-surface": "#f2f0f4",
+            "on-primary-fixed-variant": "#2f476b",
+            "warning": "#b26a00",
+            "on-secondary-container": "#035584",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "success": "#2e7d32",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcb",
+            "surface-dim": "#dbd9dd",
+            "info": "#0b6bcb",
+            "surface-container-highest": "#e3e2e5",
+            "on-primary-container": "#6f87ae",
+            "surface-tint": "#485f84",
+            "on-secondary-fixed-variant": "#004a75",
+            "surface-variant": "#e3e2e5",
+            "primary-container": "#001e40",
+            "tertiary-fixed-dim": "#fdb793",
+            "on-primary-fixed": "#001b3b",
+            "secondary": "#1f6393",
+            "outline": "#74777f",
+            "surface-container": "#efedf1",
+            "on-background": "#1a1c1e",
+            "inverse-primary": "#afc8f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Inter", "sans-serif"],
+            "headline-sm": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "headline-md": ["Inter", "sans-serif"],
+            "label-lg": ["Inter", "sans-serif"],
+            "headline-xl": ["Inter", "sans-serif"],
+            "body-sm": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-lg": ["Inter", "sans-serif"]
+          },
+          "fontSize": {
+            "label-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "600" }],
+            "headline-sm": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "600" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "700" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "400" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex">
+<!-- SideNavBar (Fixed 260px) -->
+<aside class="fixed left-0 top-0 bottom-0 w-[260px] bg-primary-container dark:bg-primary flex flex-col justify-between h-full px-4 py-6 z-30" style="background-color: rgb(0, 51, 102);">
+<div class="flex flex-col gap-8">
+<!-- Header Brand -->
+<div class="flex items-center gap-3 px-2">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/20 flex items-center justify-center shrink-0">
+<span aria-hidden="true" class="material-symbols-outlined text-secondary-container text-2xl">clinical_notes</span>
+</div>
+<div class="flex flex-col">
+<span class="text-headline-sm font-headline-sm text-on-primary dark:text-inverse-on-surface leading-tight">Clínica Veterinaria</span>
+<span class="text-body-sm font-body-sm text-on-primary-container">Portal del cliente</span>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Navegación principal" class="flex flex-col gap-1.5">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-label-lg font-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="/inicio">
+<span class="material-symbols-outlined text-xl" data-icon="home">home</span>
+<span>Inicio</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-label-lg font-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="/mascotas">
+<span class="material-symbols-outlined text-xl" data-icon="pets">pets</span>
+<span>Mis mascotas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-label-lg font-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="/reservar">
+<span class="material-symbols-outlined text-xl" data-icon="calendar_add_on">calendar_add_on</span>
+<span>Reservar cita</span>
+</a>
+<a aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-label-lg font-label-lg bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary transition-all duration-150" href="/citas">
+<span class="material-symbols-outlined text-xl" data-icon="event_note" data-weight="fill" style="font-variation-settings: &#39;FILL&#39; 1;">event_note</span>
+<span>Mis citas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-label-lg font-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="/pagos">
+<span class="material-symbols-outlined text-xl" data-icon="payments">payments</span>
+<span>Pagos</span>
+</a>
+</nav>
+</div>
+<!-- Clinic Support Footer -->
+<div class="px-3 py-3 rounded-lg bg-on-primary/5 border border-on-primary/10">
+<p class="text-label-sm font-label-sm text-on-primary">Atención de urgencias 24 h</p>
+<p class="text-body-sm font-body-sm text-on-primary-container mt-0.5">+52 (55) 4120 8900</p>
+</div>
+</aside>
+<!-- Main Shell Wrapper -->
+<div class="flex-1 ml-[260px] flex flex-col min-h-screen">
+<!-- TopNavBar (64px) -->
+<header class="sticky top-0 z-20 bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none flex justify-between items-center w-full px-8 h-16">
+<div class="flex items-center gap-3">
+<span class="text-headline-md font-headline-md text-primary dark:text-inverse-primary tracking-tight">Clínica Veterinaria</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" type="button">
+<img class="w-8 h-8 rounded-full object-cover border border-outline-variant" data-alt="A clean, professional headshot portrait of a friendly pet owner in her thirties with warm natural lighting, wearing a navy blue sweater against a soft neutral off-white studio background, matching a modern clinical veterinary portal aesthetic." src="https://lh3.googleusercontent.com/aida/ALJJyrDKoxEWoMQbhYvWwIKmtdBeMcXh2iabPhkxd8rQ-8nefoct-BxSrehD1c6Aaq_HCSFo3fNcbwHcvRsAlAQmm8QAr5mU3SehBY2rUTKmD7Rj5yfu1w0X7e9HEZMy9KhDWSdhlS92nstluGoV5dmO61KhSw9gnv-CzpSAwFulsxL4pvb0ow_Ky4ynO6C1wHaOWaRQGNurO1X7tvGlmBZ-O6cyXOSwxn7g55flfvgXGrp1ve35" data-stitch-original-src="2e5193d311ba1fb6===../../assets/07661b8e349208512581485084b6252b5bcdd42f951b7117f531498ef917fcd4.jpg">
+<span>Perfil</span>
+</button>
+<button class="px-3.5 py-2 rounded-lg text-label-lg font-label-lg text-primary dark:text-inverse-primary hover:bg-surface-container dark:hover:bg-surface-container-high transition-all duration-150" type="button">
+          Cerrar sesión
+        </button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-8 py-8 flex flex-col gap-8">
+<!-- Page Header -->
+<div class="flex items-center justify-between gap-4">
+<div>
+<h1 class="text-headline-xl font-headline-xl text-on-surface">Mis citas</h1>
+<p class="text-body-md font-body-md text-on-surface-variant mt-1">Consulta el estado de tus citas programadas, revisa tu historial clínico y gestiona tus próximas visitas.</p>
+</div>
+<a class="inline-flex items-center justify-center gap-2 h-10 px-5 rounded-lg bg-primary-container text-on-primary text-label-lg font-label-lg hover:bg-primary transition-colors duration-150 shrink-0" href="/reservar">
+<span class="material-symbols-outlined text-lg" data-icon="calendar_add_on">calendar_add_on</span>
+<span>Reservar nueva cita</span>
+</a>
+</div>
+<!-- Amber Alert Banner: Cancelaciones recientes por la clínica -->
+<section aria-label="Aviso de cancelación reciente" class="rounded-xl bg-tertiary-fixed/60 border border-warning/30 p-5 flex items-start justify-between gap-6">
+<div class="flex items-start gap-3.5">
+<span class="material-symbols-outlined text-warning text-2xl mt-0.5 shrink-0" data-icon="warning">warning</span>
+<div class="flex flex-col gap-1">
+<h2 class="text-headline-sm font-headline-sm text-on-tertiary-fixed-variant">Cancelación reciente por la clínica</h2>
+<p class="text-body-md font-body-md text-on-tertiary-fixed-variant">
+              Tu cita del <strong>Lunes 28 de septiembre de 2026 a las 11:00</strong> para <strong>Luna</strong> (Control dermatológico) fue cancelada por la clínica.
+            </p>
+<p class="text-body-sm font-body-sm text-on-tertiary-fixed-variant/90 mt-0.5">
+<strong>Motivo:</strong> Reprogramación de agenda quirúrgica de urgencia con el especialista asignado.
+            </p>
+</div>
+</div>
+<a class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-lg bg-warning text-on-primary text-label-lg font-label-lg hover:opacity-90 transition-opacity duration-150 shrink-0" href="/reservar">
+<span class="material-symbols-outlined text-lg" data-icon="event_repeat">event_repeat</span>
+<span>Reagendar</span>
+</a>
+</section>
+<!-- Tabs: Próximas (activa) e Historial -->
+<div class="flex flex-col gap-6">
+<div aria-label="Filtro de citas" class="flex items-center gap-2 border-b border-outline-variant" role="tablist">
+<button aria-controls="panel-proximas" aria-selected="true" class="px-5 py-3 text-label-lg font-label-lg text-primary border-b-2 border-primary-container transition-colors duration-150" id="tab-proximas" role="tab" type="button">
+            Próximas (3)
+          </button>
+<button aria-controls="panel-historial" aria-selected="false" class="px-5 py-3 text-label-lg font-label-lg text-on-surface-variant border-b-2 border-transparent hover:text-on-surface transition-colors duration-150" id="tab-historial" role="tab" type="button">
+            Historial (3)
+          </button>
+</div>
+<!-- Panel: Próximas -->
+<div aria-labelledby="tab-proximas" class="grid grid-cols-1 gap-4" id="panel-proximas" role="tabpanel">
+<!-- Card 1: Confirmada -->
+<article class="bg-surface-container-lowest rounded-xl p-6 shadow-sm border border-outline-variant/60 flex flex-col gap-5">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-3">
+<h3 class="text-headline-md font-headline-md text-on-surface">Max</h3>
+<span class="px-2.5 py-0.5 rounded text-label-sm font-label-sm bg-secondary-fixed text-on-secondary-fixed-variant" style="background-color: rgb(226, 242, 231); color: rgb(20, 92, 36);">Confirmada</span>
+</div>
+<p class="text-body-lg font-body-lg text-on-surface-variant">Consulta general y vacunación anual</p>
+</div>
+<div class="text-right">
+<span class="text-label-sm font-label-sm text-on-surface-variant block">Folio</span>
+<span class="text-label-lg font-label-lg text-on-surface">CVP-2026-0842</span>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-4 py-4 border-y border-outline-variant/50">
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Fecha y hora</span>
+<span class="text-body-md font-body-md text-on-surface">Viernes 2 de octubre de 2026 a las 10:30</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Veterinario</span>
+<span class="text-body-md font-body-md text-on-surface">Dra. Sofía Mendoza</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Origen de la cita</span>
+<span class="text-body-md font-body-md text-on-surface">Web</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Costo / Saldo pendiente</span>
+<span class="text-body-md font-body-md text-on-surface">$1,250.00 MXN · <strong class="text-warning">$450.00 MXN</strong></span>
+</div>
+</div>
+<div class="flex items-center justify-end gap-3">
+<button class="h-10 px-4 rounded-lg border border-outline text-primary text-label-lg font-label-lg hover:bg-surface-container transition-colors duration-150" type="button">
+                Ver detalle
+              </button>
+<button class="h-10 px-4 rounded-lg text-label-lg font-label-lg hover:opacity-90 transition-opacity duration-150 bg-transparent border border-outline text-primary" type="button">
+                Cancelar cita
+              </button>
+</div>
+</article>
+<!-- Card 2: Pendiente -->
+<article class="bg-surface-container-lowest rounded-xl p-6 shadow-sm border border-outline-variant/60 flex flex-col gap-5">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-3">
+<h3 class="text-headline-md font-headline-md text-on-surface">Luna</h3>
+<span class="px-2.5 py-0.5 rounded text-label-sm font-label-sm bg-tertiary-fixed text-on-tertiary-fixed-variant" style="background-color: rgb(249, 238, 220); color: rgb(107, 63, 0);">Pendiente</span>
+</div>
+<p class="text-body-lg font-body-lg text-on-surface-variant">Limpieza dental ultrasónica</p>
+</div>
+<div class="text-right">
+<span class="text-label-sm font-label-sm text-on-surface-variant block">Folio</span>
+<span class="text-label-lg font-label-lg text-on-surface">CVP-2026-0859</span>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-4 py-4 border-y border-outline-variant/50">
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Fecha y hora</span>
+<span class="text-body-md font-body-md text-on-surface">Miércoles 7 de octubre de 2026 a las 16:00</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Veterinario</span>
+<span class="text-body-md font-body-md text-on-surface">Dr. Alejandro Ruiz</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Origen de la cita</span>
+<span class="text-body-md font-body-md text-on-surface">Movil</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Costo / Saldo pendiente</span>
+<span class="text-body-md font-body-md text-on-surface">$2,800.00 MXN · <strong class="text-warning">$2,800.00 MXN</strong></span>
+</div>
+</div>
+<div class="flex items-center justify-end gap-3">
+<button class="h-10 px-4 rounded-lg border border-outline text-primary text-label-lg font-label-lg hover:bg-surface-container transition-colors duration-150" type="button">
+                Ver detalle
+              </button>
+<button class="h-10 px-4 rounded-lg text-label-lg font-label-lg hover:opacity-90 transition-opacity duration-150 bg-transparent border border-outline text-primary" type="button">
+                Cancelar cita
+              </button>
+</div>
+</article>
+<!-- Card 3: Confirmada -->
+<article class="bg-surface-container-lowest rounded-xl p-6 shadow-sm border border-outline-variant/60 flex flex-col gap-5">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-3">
+<h3 class="text-headline-md font-headline-md text-on-surface">Simba</h3>
+<span class="px-2.5 py-0.5 rounded text-label-sm font-label-sm bg-secondary-fixed text-on-secondary-fixed-variant" style="background-color: rgb(226, 242, 231); color: rgb(20, 92, 36);">Confirmada</span>
+</div>
+<p class="text-body-lg font-body-lg text-on-surface-variant">Control cardiológico de seguimiento</p>
+</div>
+<div class="text-right">
+<span class="text-label-sm font-label-sm text-on-surface-variant block">Folio</span>
+<span class="text-label-lg font-label-lg text-on-surface">CVP-2026-0871</span>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-4 py-4 border-y border-outline-variant/50">
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Fecha y hora</span>
+<span class="text-body-md font-body-md text-on-surface">Lunes 12 de octubre de 2026 a las 09:15</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Veterinario</span>
+<span class="text-body-md font-body-md text-on-surface">Dra. Valeria Castro</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Origen de la cita</span>
+<span class="text-body-md font-body-md text-on-surface">Telefonica</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Costo / Saldo pendiente</span>
+<span class="text-body-md font-body-md text-on-surface">$1,600.00 MXN · <span class="text-success font-medium">$0.00 MXN</span></span>
+</div>
+</div>
+<div class="flex items-center justify-end gap-3">
+<button class="h-10 px-4 rounded-lg border border-outline text-primary text-label-lg font-label-lg hover:bg-surface-container transition-colors duration-150" type="button">
+                Ver detalle
+              </button>
+<button class="h-10 px-4 rounded-lg text-label-lg font-label-lg hover:opacity-90 transition-opacity duration-150 bg-transparent border border-outline text-primary" type="button">
+                Cancelar cita
+              </button>
+</div>
+</article>
+</div>
+<!-- Panel: Historial (Hidden by default) -->
+<div aria-labelledby="tab-historial" class="hidden grid grid-cols-1 gap-4" id="panel-historial" role="tabpanel">
+<!-- Card 4: Atendida -->
+<article class="bg-surface-container-lowest rounded-xl p-6 shadow-sm border border-outline-variant/60 flex flex-col gap-5">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-3">
+<h3 class="text-headline-md font-headline-md text-on-surface">Max</h3>
+<span class="px-2.5 py-0.5 rounded text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed-variant" style="background-color: rgb(225, 237, 250); color: rgb(0, 59, 114);">Atendida</span>
+</div>
+<p class="text-body-lg font-body-lg text-on-surface-variant">Desparasitación interna y perfil bioquímico</p>
+</div>
+<div class="text-right">
+<span class="text-label-sm font-label-sm text-on-surface-variant block">Folio</span>
+<span class="text-label-lg font-label-lg text-on-surface">CVP-2026-0714</span>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-4 py-4 border-y border-outline-variant/50">
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Fecha y hora</span>
+<span class="text-body-md font-body-md text-on-surface">Jueves 10 de septiembre de 2026 a las 12:00</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Veterinario</span>
+<span class="text-body-md font-body-md text-on-surface">Dra. Sofía Mendoza</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Origen de la cita</span>
+<span class="text-body-md font-body-md text-on-surface">Presencial</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Costo / Saldo pendiente</span>
+<span class="text-body-md font-body-md text-on-surface">$1,450.00 MXN · <span class="text-success font-medium">$0.00 MXN</span></span>
+</div>
+</div>
+<div class="flex items-center justify-end gap-3">
+<button class="h-10 px-4 rounded-lg border border-outline text-primary text-label-lg font-label-lg hover:bg-surface-container transition-colors duration-150" type="button">
+                Ver detalle
+              </button>
+</div>
+</article>
+<!-- Card 5: Cancelada -->
+<article class="bg-surface-container-lowest rounded-xl p-6 shadow-sm border border-outline-variant/60 flex flex-col gap-5">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-3">
+<h3 class="text-headline-md font-headline-md text-on-surface">Luna</h3>
+<span class="px-2.5 py-0.5 rounded text-label-sm font-label-sm bg-error-container text-on-error-container">Cancelada</span>
+</div>
+<p class="text-body-lg font-body-lg text-on-surface-variant">Control dermatológico</p>
+</div>
+<div class="text-right">
+<span class="text-label-sm font-label-sm text-on-surface-variant block">Folio</span>
+<span class="text-label-lg font-label-lg text-on-surface">CVP-2026-0798</span>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-4 py-4 border-y border-outline-variant/50">
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Fecha y hora</span>
+<span class="text-body-md font-body-md text-on-surface">Lunes 28 de septiembre de 2026 a las 11:00</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Veterinario</span>
+<span class="text-body-md font-body-md text-on-surface">Dr. Alejandro Ruiz</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Origen de la cita</span>
+<span class="text-body-md font-body-md text-on-surface">Web</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Costo / Saldo pendiente</span>
+<span class="text-body-md font-body-md text-on-surface">$950.00 MXN · <span class="text-on-surface-variant">$0.00 MXN</span></span>
+</div>
+</div>
+<div class="flex items-center justify-end gap-3">
+<button class="h-10 px-4 rounded-lg border border-outline text-primary text-label-lg font-label-lg hover:bg-surface-container transition-colors duration-150" type="button">
+                Ver detalle
+              </button>
+</div>
+</article>
+</div>
+</div>
+</main>
+</div>
+<script>
+    const tabProximas = document.getElementById('tab-proximas');
+    const tabHistorial = document.getElementById('tab-historial');
+    const panelProximas = document.getElementById('panel-proximas');
+    const panelHistorial = document.getElementById('panel-historial');
+
+    function activateTab(activeTab, inactiveTab, activePanel, inactivePanel) {
+      activeTab.setAttribute('aria-selected', 'true');
+      activeTab.classList.add('text-primary', 'border-primary-container');
+      activeTab.classList.remove('text-on-surface-variant', 'border-transparent');
+
+      inactiveTab.setAttribute('aria-selected', 'false');
+      inactiveTab.classList.remove('text-primary', 'border-primary-container');
+      inactiveTab.classList.add('text-on-surface-variant', 'border-transparent');
+
+      activePanel.classList.remove('hidden');
+      inactivePanel.classList.add('hidden');
+    }
+
+    tabProximas.addEventListener('click', () => {
+      activateTab(tabProximas, tabHistorial, panelProximas, panelHistorial);
+    });
+
+    tabHistorial.addEventListener('click', () => {
+      activateTab(tabHistorial, tabProximas, panelHistorial, panelProximas);
+    });
+  </script>
+
+
+</body></html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Iniciar sesión · Clínica Veterinaria</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#b47858",
+            "primary-fixed-dim": "#afc8f2",
+            "on-secondary-fixed": "#001d32",
+            "secondary-fixed": "#cde5ff",
+            "primary": "#000511",
+            "outline-variant": "#c4c6cf",
+            "background": "#faf9fc",
+            "surface-container-low": "#f4f3f6",
+            "danger": "#ba1a1a",
+            "inverse-surface": "#2f3033",
+            "on-tertiary-fixed-variant": "#6a3a20",
+            "on-tertiary-fixed": "#341100",
+            "on-surface": "#1a1c1e",
+            "primary-fixed": "#d5e3ff",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e9e7eb",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf9fc",
+            "secondary-container": "#8fc9ff",
+            "tertiary-container": "#381300",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#0e0200",
+            "secondary-fixed-dim": "#95ccff",
+            "surface": "#faf9fc",
+            "on-surface-variant": "#44474e",
+            "inverse-on-surface": "#f2f0f4",
+            "on-primary-fixed-variant": "#2f476b",
+            "warning": "#b26a00",
+            "on-secondary-container": "#035584",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "success": "#2e7d32",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcb",
+            "surface-dim": "#dbd9dd",
+            "info": "#0b6bcb",
+            "surface-container-highest": "#e3e2e5",
+            "on-primary-container": "#6f87ae",
+            "surface-tint": "#485f84",
+            "on-secondary-fixed-variant": "#004a75",
+            "surface-variant": "#e3e2e5",
+            "primary-container": "#001e40",
+            "tertiary-fixed-dim": "#fdb793",
+            "on-primary-fixed": "#001b3b",
+            "secondary": "#1f6393",
+            "outline": "#74777f",
+            "surface-container": "#efedf1",
+            "on-background": "#1a1c1e",
+            "inverse-primary": "#afc8f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "label-sm": [
+              "Inter"
+            ],
+            "headline-sm": [
+              "Inter"
+            ],
+            "body-md": [
+              "Inter"
+            ],
+            "headline-md": [
+              "Inter"
+            ],
+            "label-lg": [
+              "Inter"
+            ],
+            "headline-xl": [
+              "Inter"
+            ],
+            "body-sm": [
+              "Inter"
+            ],
+            "body-lg": [
+              "Inter"
+            ],
+            "headline-lg": [
+              "Inter"
+            ]
+          },
+          "fontSize": {
+            "label-sm": [
+              "0.75rem",
+              {
+                "lineHeight": "1rem",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-sm": [
+              "1rem",
+              {
+                "lineHeight": "1.5rem",
+                "fontWeight": "600"
+              }
+            ],
+            "body-md": [
+              "0.875rem",
+              {
+                "lineHeight": "1.25rem",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-md": [
+              "1.25rem",
+              {
+                "lineHeight": "1.75rem",
+                "fontWeight": "600"
+              }
+            ],
+            "label-lg": [
+              "0.875rem",
+              {
+                "lineHeight": "1.25rem",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-xl": [
+              "2rem",
+              {
+                "lineHeight": "2.5rem",
+                "fontWeight": "700"
+              }
+            ],
+            "body-sm": [
+              "0.75rem",
+              {
+                "lineHeight": "1rem",
+                "fontWeight": "400"
+              }
+            ],
+            "body-lg": [
+              "1.125rem",
+              {
+                "lineHeight": "1.75rem",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg": [
+              "1.5rem",
+              {
+                "lineHeight": "2rem",
+                "fontWeight": "600"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col justify-center items-center px-margin py-space-xl antialiased">
+<main class="w-full max-w-[460px] flex flex-col gap-space-lg">
+<!-- Identidad de la clínica -->
+<header class="flex flex-col items-center text-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[26px]" style="font-variation-settings: &#39;FILL&#39; 1;">local_hospital</span>
+</div>
+<div class="flex flex-col items-center gap-space-xs">
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Clínica Veterinaria</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Portal del cliente
+        </p>
+</div>
+<!-- Badge destacado de guardia de urgencias -->
+<div class="inline-flex items-center gap-space-xs px-3 py-1 rounded bg-error-container text-on-error-container mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">emergency</span>
+<span class="font-label-sm text-label-sm">Guardia de urgencias 24 h</span>
+</div>
+</header>
+<!-- Tarjeta blanca de inicio de sesión -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg border border-outline-variant/60 shadow-sm">
+<div class="mb-space-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface">
+          Iniciar sesión
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+          Ingresa tus credenciales para acceder al historial y citas de tus mascotas.
+        </p>
+</div>
+<form action="#" class="flex flex-col gap-space-md" method="POST" novalidate>
+<!-- Campo: Correo electrónico -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-lg text-label-lg text-on-surface" for="email">
+            Correo electrónico
+          </label>
+<input autocomplete="email" class="h-10 w-full rounded-lg border border-outline bg-surface-container-lowest px-3 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary-container focus:ring-2 focus:ring-primary-container/25 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-container transition-all duration-150" id="email" name="email" placeholder="nombre@correo.com" required type="email">
+</div>
+<!-- Campo: Contraseña -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface" for="password">
+              Contraseña
+            </label>
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary-container hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-container rounded" href="/auth/forgot-password">
+              Olvidé mi contraseña
+            </a>
+</div>
+<div class="relative">
+<input autocomplete="current-password" class="h-10 w-full rounded-lg border border-outline bg-surface-container-lowest pl-3 pr-10 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary-container focus:ring-2 focus:ring-primary-container/25 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-container transition-all duration-150" id="password" name="password" placeholder="Ingresa tu contraseña" required type="password">
+<button aria-label="Mostrar u ocultar contraseña" class="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-on-surface-variant hover:text-on-surface rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-container" id="toggle-password" type="button">
+<span class="material-symbols-outlined text-[20px]" id="toggle-password-icon">visibility</span>
+</button>
+</div>
+</div>
+<!-- Botón primario -->
+<button class="mt-space-sm h-10 w-full rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-sm hover:bg-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-container transition-all duration-150" type="submit">
+<span>Iniciar sesión</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</form>
+<!-- Enlace secundario: Crear cuenta -->
+<div class="mt-space-lg pt-space-md border-t border-outline-variant/60 text-center">
+<p class="font-body-md text-body-md text-on-surface-variant">
+          ¿Aún no tienes cuenta?
+          <a class="font-label-lg text-label-lg text-secondary hover:text-primary-container hover:underline ml-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-container rounded" href="/auth/register">
+            Crear cuenta
+          </a>
+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-md">
+          Al iniciar sesión aceptas nuestro
+          <a class="font-label-sm text-label-sm text-secondary hover:text-primary-container hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-container rounded" href="/legal/privacy">
+            Aviso de privacidad
+          </a>
+</p>
+</div>
+</section>
+<!-- Información de contacto de la clínica -->
+<footer class="bg-surface-container-low rounded-xl p-space-md border border-outline-variant/50 flex flex-col gap-space-sm">
+<div class="flex items-start gap-space-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-primary-container shrink-0 mt-0.5">location_on</span>
+<span class="font-body-sm text-body-sm">
+          Av. de los Insurgentes Sur 1420, Col. del Valle, Ciudad de México
+        </span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-1">
+<a class="flex items-center gap-space-sm text-on-surface-variant hover:text-primary-container transition-colors" href="tel:+525541208890">
+<span class="material-symbols-outlined text-[18px] text-primary-container shrink-0">call</span>
+<span class="font-body-sm text-body-sm">+52 55 4120 8890</span>
+</a>
+<a class="flex items-center gap-space-sm text-on-surface-variant hover:text-primary-container transition-colors" href="https://wa.me/525588901234" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-primary-container shrink-0">chat</span>
+<span class="font-body-sm text-body-sm">WhatsApp: +52 55 8890 1234</span>
+</a>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-primary-container shrink-0">mail</span>
+<a class="font-body-sm text-body-sm hover:text-primary-container hover:underline transition-colors" href="mailto:contacto@clinicalvetprecision.com" style="opacity: 0;">contacto@clinicalvetprecision.com</a>
+</div>
+</footer>
+</main>
+<script>
+    (function () {
+      const toggleBtn = document.getElementById('toggle-password');
+      const passwordInput = document.getElementById('password');
+      const toggleIcon = document.getElementById('toggle-password-icon');
+
+      if (toggleBtn && passwordInput && toggleIcon) {
+        toggleBtn.addEventListener('click', function () {
+          const isPassword = passwordInput.getAttribute('type') === 'password';
+          passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+          toggleIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+        });
+      }
+    })();
+  </script>
+</body></html>

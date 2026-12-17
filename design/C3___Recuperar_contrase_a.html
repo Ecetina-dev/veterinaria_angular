@@ -1,0 +1,207 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Recuperar contraseña · Clínica Veterinaria</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#b47858",
+            "primary-fixed-dim": "#afc8f2",
+            "on-secondary-fixed": "#001d32",
+            "secondary-fixed": "#cde5ff",
+            "primary": "#000511",
+            "outline-variant": "#c4c6cf",
+            "background": "#faf9fc",
+            "surface-container-low": "#f4f3f6",
+            "danger": "#ba1a1a",
+            "inverse-surface": "#2f3033",
+            "on-tertiary-fixed-variant": "#6a3a20",
+            "on-tertiary-fixed": "#341100",
+            "on-surface": "#1a1c1e",
+            "primary-fixed": "#d5e3ff",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e9e7eb",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf9fc",
+            "secondary-container": "#8fc9ff",
+            "tertiary-container": "#381300",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#0e0200",
+            "secondary-fixed-dim": "#95ccff",
+            "surface": "#faf9fc",
+            "on-surface-variant": "#44474e",
+            "inverse-on-surface": "#f2f0f4",
+            "on-primary-fixed-variant": "#2f476b",
+            "warning": "#b26a00",
+            "on-secondary-container": "#035584",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "success": "#2e7d32",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcb",
+            "surface-dim": "#dbd9dd",
+            "info": "#0b6bcb",
+            "surface-container-highest": "#e3e2e5",
+            "on-primary-container": "#6f87ae",
+            "surface-tint": "#485f84",
+            "on-secondary-fixed-variant": "#004a75",
+            "surface-variant": "#e3e2e5",
+            "primary-container": "#001e40",
+            "tertiary-fixed-dim": "#fdb793",
+            "on-primary-fixed": "#001b3b",
+            "secondary": "#1f6393",
+            "outline": "#74777f",
+            "surface-container": "#efedf1",
+            "on-background": "#1a1c1e",
+            "inverse-primary": "#afc8f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "sans": ["Inter", "sans-serif"],
+            "label-sm": ["Inter", "sans-serif"],
+            "headline-sm": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "headline-md": ["Inter", "sans-serif"],
+            "label-lg": ["Inter", "sans-serif"],
+            "headline-xl": ["Inter", "sans-serif"],
+            "body-sm": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-lg": ["Inter", "sans-serif"]
+          },
+          "fontSize": {
+            "label-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "600" }],
+            "headline-sm": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "600" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "700" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "400" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-sans font-body-md text-body-md antialiased min-h-screen flex flex-col justify-between">
+<main class="flex-1 flex items-center justify-center px-margin py-space-xl">
+<div class="w-full max-w-md">
+<div class="flex flex-col items-center text-center mb-space-lg">
+<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary flex items-center justify-center mb-space-md shadow-sm">
+<span class="material-symbols-outlined text-headline-lg" data-icon="pets">pets</span>
+</div>
+<span class="font-headline-md text-headline-md text-primary-container tracking-tight">Clínica Veterinaria</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Portal del cliente</span>
+</div>
+<section class="bg-surface-container-lowest rounded-xl p-space-lg border border-outline-variant/60 shadow-sm">
+<div class="mb-space-lg">
+<div class="flex items-center justify-between mb-space-xs">
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Recuperar contraseña</h1>
+<span class="font-label-sm text-label-sm text-on-secondary-container bg-secondary-fixed px-space-sm py-space-xs rounded">Paso 1</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Ingresa el correo electrónico asociado a tu cuenta para recibir las instrucciones de restablecimiento.
+          </p>
+</div>
+<form class="space-y-space-md" id="recover-form" novalidate>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-sm" for="email">
+              Correo electrónico
+            </label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="mail">mail</span>
+<input autocomplete="email" class="w-full h-10 pl-10 pr-3 rounded-lg border border-outline bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all duration-150" id="email" name="email" placeholder="nombre@ejemplo.com" required type="email">
+</div>
+<p class="hidden mt-space-xs font-body-sm text-body-sm text-danger" id="email-error">
+              Por favor, ingresa un correo electrónico válido.
+            </p>
+</div>
+<button class="w-full h-10 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-sm transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary-container/30 focus:ring-offset-2" id="submit-btn" type="submit">
+<span>Enviar enlace</span>
+<span class="material-symbols-outlined text-body-lg" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+<div aria-live="polite" class="mt-space-lg rounded-lg bg-secondary-fixed text-on-secondary-fixed-variant p-space-md flex items-start gap-space-sm" id="neutral-banner" role="status">
+<span class="material-symbols-outlined shrink-0 mt-0.5 text-on-secondary-fixed-variant" data-icon="info">info</span>
+<p class="font-body-md text-body-md">
+            Si el correo está registrado, recibirás un enlace para restablecer tu contraseña
+          </p>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-outline-variant/60 text-center">
+<a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-secondary hover:text-primary-container transition-colors duration-150" href="/auth/login">
+<span class="material-symbols-outlined text-body-md" data-icon="arrow_back">arrow_back</span>
+<span>Volver a iniciar sesión</span>
+</a>
+</div>
+</section>
+</div>
+</main>
+<footer class="py-space-md px-margin text-center">
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2026 Clínica Veterinaria. Todos los derechos reservados.</p>
+</footer>
+<script>
+    const form = document.getElementById('recover-form');
+    const emailInput = document.getElementById('email');
+    const emailError = document.getElementById('email-error');
+    const submitBtn = document.getElementById('submit-btn');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const value = emailInput.value.trim();
+      const isValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+
+      if (!isValid) {
+        emailError.classList.remove('hidden');
+        emailInput.classList.add('border-danger');
+        emailInput.focus();
+        return;
+      }
+
+      emailError.classList.add('hidden');
+      emailInput.classList.remove('border-danger');
+
+      submitBtn.disabled = true;
+      submitBtn.classList.add('opacity-75', 'cursor-not-allowed');
+      submitBtn.innerHTML = '<span>Enviando enlace...</span>';
+
+      setTimeout(() => {
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-75', 'cursor-not-allowed');
+        submitBtn.innerHTML = '<span>Enviar enlace</span><span class="material-symbols-outlined text-body-lg" data-icon="arrow_forward">arrow_forward</span>';
+      }, 900);
+    });
+  </script>
+</body></html>

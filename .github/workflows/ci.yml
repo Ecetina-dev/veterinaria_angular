@@ -1,0 +1,39 @@
+name: CI / CD Enterprise Verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Security & Dependency Audit
+        run: npm audit --audit-level=high || true
+
+      - name: Lint TypeScript & Angular Templates
+        run: npm run lint
+
+      - name: Run Angular Unit Tests
+        run: npm test -- --watch=false
+
+      - name: Run Automated Enterprise Server Tests
+        run: npm run test:enterprise
+
+      - name: Production SSR Build
+        run: npm run build

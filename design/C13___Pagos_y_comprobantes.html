@@ -1,0 +1,305 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Pagos y comprobantes · Clinical Veterinary Precision</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#b47858",
+            "primary-fixed-dim": "#afc8f2",
+            "on-secondary-fixed": "#001d32",
+            "secondary-fixed": "#cde5ff",
+            "primary": "#000511",
+            "outline-variant": "#c4c6cf",
+            "background": "#faf9fc",
+            "surface-container-low": "#f4f3f6",
+            "danger": "#ba1a1a",
+            "inverse-surface": "#2f3033",
+            "on-tertiary-fixed-variant": "#6a3a20",
+            "on-tertiary-fixed": "#341100",
+            "on-surface": "#1a1c1e",
+            "primary-fixed": "#d5e3ff",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e9e7eb",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf9fc",
+            "secondary-container": "#8fc9ff",
+            "tertiary-container": "#381300",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#0e0200",
+            "secondary-fixed-dim": "#95ccff",
+            "surface": "#faf9fc",
+            "on-surface-variant": "#44474e",
+            "inverse-on-surface": "#f2f0f4",
+            "on-primary-fixed-variant": "#2f476b",
+            "warning": "#b26a00",
+            "on-secondary-container": "#035584",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "success": "#2e7d32",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcb",
+            "surface-dim": "#dbd9dd",
+            "info": "#0b6bcb",
+            "surface-container-highest": "#e3e2e5",
+            "on-primary-container": "#6f87ae",
+            "surface-tint": "#485f84",
+            "on-secondary-fixed-variant": "#004a75",
+            "surface-variant": "#e3e2e5",
+            "primary-container": "#001e40",
+            "tertiary-fixed-dim": "#fdb793",
+            "on-primary-fixed": "#001b3b",
+            "secondary": "#1f6393",
+            "outline": "#74777f",
+            "surface-container": "#efedf1",
+            "on-background": "#1a1c1e",
+            "inverse-primary": "#afc8f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Inter"],
+            "headline-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "headline-md": ["Inter"],
+            "label-lg": ["Inter"],
+            "headline-xl": ["Inter"],
+            "body-sm": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-lg": ["Inter"]
+          },
+          "fontSize": {
+            "label-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "600" }],
+            "headline-sm": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "600" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "700" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "400" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased">
+<!-- SideNavBar (Fija 260px a la izquierda) -->
+<aside class="fixed left-0 top-0 bottom-0 w-[260px] bg-primary-container dark:bg-primary z-30 flex flex-col justify-between h-full px-4 py-6" style="background-color: rgb(0, 51, 102);">
+<div>
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2 mb-8">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/20 flex items-center justify-center shrink-0">
+<span aria-label="Logotipo de la clínica veterinaria" class="material-symbols-outlined text-secondary-container">clinical_notes</span>
+</div>
+<div class="min-w-0">
+<p class="font-headline-sm text-headline-sm text-on-primary truncate">Clínica Veterinaria</p>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim">Portal del cliente</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Navegación principal" class="space-y-1">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150 font-label-lg text-label-lg" href="/inicio">
+<span class="material-symbols-outlined text-[20px]">home</span>
+<span>Inicio</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150 font-label-lg text-label-lg" href="/mascotas">
+<span class="material-symbols-outlined text-[20px]">pets</span>
+<span>Mis mascotas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150 font-label-lg text-label-lg" href="/reservar-cita">
+<span class="material-symbols-outlined text-[20px]">calendar_add_on</span>
+<span>Reservar cita</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150 font-label-lg text-label-lg" href="/mis-citas">
+<span class="material-symbols-outlined text-[20px]">event_note</span>
+<span>Mis citas</span>
+</a>
+<a aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary transition-all duration-150 font-label-lg text-label-lg" href="/pagos">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">payments</span>
+<span>Pagos</span>
+</a>
+</nav>
+</div>
+<!-- Footer Help Card -->
+<div class="px-3 py-3 rounded-lg bg-on-primary-fixed-variant/30 border border-primary-fixed-dim/20">
+<p class="font-label-sm text-label-sm text-primary-fixed">Atención al cliente</p>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim mt-1">Lunes a sábado, 8:00 – 20:00 h</p>
+</div>
+</aside>
+<!-- Main Shell Wrapper (Offset 260px) -->
+<div class="pl-[260px] min-h-screen flex flex-col">
+<!-- TopNavBar (64px) -->
+<header class="sticky top-0 z-20 bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none flex justify-between items-center w-full px-8 h-16">
+<div class="flex items-center gap-3">
+<h1 class="font-headline-md text-headline-md text-primary dark:text-inverse-primary font-bold tracking-tight">Clínica Veterinaria</h1>
+</div>
+<div class="flex items-center gap-4">
+<a class="flex items-center gap-2 px-3 h-10 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all duration-150 font-label-lg text-label-lg" href="/perfil">
+<img alt="Avatar del cliente" class="w-7 h-7 rounded-full object-cover bg-surface-container-high" data-alt="Retrato profesional de un tutor de mascota sonriendo suavemente en un entorno clínico luminoso y limpio, fondo blanco y tonos azul marino corporativos, estilo fotografía moderna de alta precisión." src="https://lh3.googleusercontent.com/aida/ALJJyrAs88Yq_tkC8OxzV_vSvSgVVyVXPuhvaNehHqbIcDCY4aqAt92TzjO0Ge_qR50SskkiaSt3Ai_qsVSY7bs9fQg14Akmrd_tPROeSwtdjO7Cutc5dyN3zhIKog2_FO9nwRL7npL1V6RHKvuVOll4wLyRWzsnFJi3BW3SKU2I5_HKyCeVn5pSQ_v1BJCZbMeV65V7VW-BzwJUk4mOZjFUpsf9BLn-AYQnpWIbByNtUPtZuwTS" data-stitch-original-src="2603e4aa23784dd0===../../assets/249c40baa854ec987a8323d6d61f8812b2450a0765f233aa3820bc06b7ce9a77.jpg">
+<span>Perfil</span>
+</a>
+<button class="flex items-center gap-2 px-3 h-10 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all duration-150 font-label-lg text-label-lg" type="button">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+<span>Cerrar sesión</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area (Max 1200px, 32px margins) -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-8 py-8">
+<!-- Page Header -->
+<div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Pagos y comprobantes</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Consulte el historial de sus comprobantes fiscales y descargue los archivos PDF disponibles.</p>
+</div>
+<div class="flex items-center gap-3">
+<div class="relative">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+<input class="h-10 pl-9 pr-4 w-64 rounded-lg border border-outline bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20" id="searchFolio" placeholder="Buscar por folio digital..." type="text">
+</div>
+</div>
+</div>
+<!-- Comprobantes Table Card (#ffffff, radio 12px, padding 24px, nivel 1 shadow) -->
+<section class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_1px_3px_rgba(0,28,61,0.08)] border border-outline-variant/60">
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">Historial de comprobantes</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Valores expresados en moneda nacional (MXN)</span>
+</div>
+<div class="overflow-x-auto rounded-lg border border-outline-variant">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant text-on-surface-variant font-label-lg text-label-lg"><th class="py-3 whitespace-nowrap px-2" scope="col">Folio digital</th><th class="py-3 whitespace-nowrap px-2" scope="col">Fecha de emisión</th><th class="py-3 whitespace-nowrap text-right px-2" scope="col">Subtotal</th><th class="py-3 whitespace-nowrap text-right px-2" scope="col">IVA</th><th class="py-3 whitespace-nowrap text-right px-2" scope="col">Total</th><th class="py-3 whitespace-nowrap text-right px-2" scope="col">Acciones</th></tr>
+</thead>
+<tbody class="divide-y divide-outline-variant font-body-md text-body-md text-on-surface" id="comprobantesBody"><tr class="bg-surface-container-lowest hover:bg-surface-container-low/70 transition-colors duration-150" data-folio="FOL-2026-004812"><td class="py-3.5 font-label-lg text-label-lg text-primary whitespace-nowrap px-2">FOL-2026-004812</td><td class="py-3.5 text-on-surface-variant px-2">02/10/2026</td><td class="py-3.5 text-right tabular-nums whitespace-nowrap px-2">$1,064.36 MXN</td><td class="py-3.5 text-right tabular-nums whitespace-nowrap px-2">$170.20 MXN</td><td class="py-3.5 text-right font-label-lg text-label-lg text-primary tabular-nums whitespace-nowrap px-2">$1,234.56 MXN</td><td class="py-3.5 text-right whitespace-nowrap px-2"><div class="inline-flex items-center justify-end gap-1.5"><button class="inline-flex items-center gap-1.5 px-3 h-9 rounded-lg border border-outline text-primary hover:bg-surface-container transition-all duration-150 font-label-sm text-label-sm" onclick="verComprobante(&#39;FOL-2026-004812&#39;, &#39;02/10/2026&#39;, &#39;$1,064.36 MXN&#39;, &#39;$170.20 MXN&#39;, &#39;$1,234.56 MXN&#39;)" type="button"><span class="material-symbols-outlined text-[16px]">visibility</span><span>Ver comprobante</span></button><button class="inline-flex items-center gap-1.5 px-3 h-9 rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-all duration-150 font-label-sm text-label-sm" onclick="descargarPdf(&#39;FOL-2026-004812&#39;)" type="button"><span class="material-symbols-outlined text-[16px]">download</span><span>Descargar PDF</span></button></div></td></tr><tr class="bg-surface-container-low/60 hover:bg-surface-container-low transition-colors duration-150" data-folio="FOL-2026-004789"><td class="py-3.5 font-label-lg text-label-lg text-primary whitespace-nowrap px-2">FOL-2026-004789</td><td class="py-3.5 text-on-surface-variant px-2">21/09/2026</td><td class="py-3.5 text-right tabular-nums whitespace-nowrap px-2">$732.76 MXN</td><td class="py-3.5 text-right tabular-nums whitespace-nowrap px-2">$117.24 MXN</td><td class="py-3.5 text-right font-label-lg text-label-lg text-primary tabular-nums whitespace-nowrap px-2">$850.00 MXN</td><td class="py-3.5 text-right whitespace-nowrap px-2"><div class="inline-flex items-center justify-end gap-1.5"><button class="inline-flex items-center gap-1.5 px-3 h-9 rounded-lg border border-outline text-primary hover:bg-surface-container transition-all duration-150 font-label-sm text-label-sm" onclick="verComprobante(&#39;FOL-2026-004789&#39;, &#39;21/09/2026&#39;, &#39;$732.76 MXN&#39;, &#39;$117.24 MXN&#39;, &#39;$850.00 MXN&#39;)" type="button"><span class="material-symbols-outlined text-[16px]">visibility</span><span>Ver comprobante</span></button><button class="inline-flex items-center gap-1.5 px-3 h-9 rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-all duration-150 font-label-sm text-label-sm" onclick="descargarPdf(&#39;FOL-2026-004789&#39;)" type="button"><span class="material-symbols-outlined text-[16px]">download</span><span>Descargar PDF</span></button></div></td></tr><tr class="bg-surface-container-lowest hover:bg-surface-container-low/70 transition-colors duration-150" data-folio="FOL-2026-004710"><td class="py-3.5 font-label-lg text-label-lg text-primary whitespace-nowrap px-2">FOL-2026-004710</td><td class="py-3.5 text-on-surface-variant px-2">10/09/2026</td><td class="py-3.5 text-right tabular-nums whitespace-nowrap px-2">$500.00 MXN</td><td class="py-3.5 text-right tabular-nums whitespace-nowrap px-2">$80.00 MXN</td><td class="py-3.5 text-right font-label-lg text-label-lg text-primary tabular-nums whitespace-nowrap px-2">$580.00 MXN</td><td class="py-3.5 text-right whitespace-nowrap px-2"><div class="inline-flex items-center justify-end gap-1.5"><button class="inline-flex items-center gap-1.5 px-3 h-9 rounded-lg border border-outline text-primary hover:bg-surface-container transition-all duration-150 font-label-sm text-label-sm" onclick="verComprobante(&#39;FOL-2026-004710&#39;, &#39;10/09/2026&#39;, &#39;$500.00 MXN&#39;, &#39;$80.00 MXN&#39;, &#39;$580.00 MXN&#39;)" type="button"><span class="material-symbols-outlined text-[16px]">visibility</span><span>Ver comprobante</span></button></div></td></tr><tr class="bg-surface-container-low/60 hover:bg-surface-container-low transition-colors duration-150" data-folio="FOL-2026-004655"><td class="py-3.5 font-label-lg text-label-lg text-primary whitespace-nowrap px-2">FOL-2026-004655</td><td class="py-3.5 text-on-surface-variant px-2">01/09/2026</td><td class="py-3.5 text-right tabular-nums whitespace-nowrap px-2">$1,896.55 MXN</td><td class="py-3.5 text-right tabular-nums whitespace-nowrap px-2">$303.45 MXN</td><td class="py-3.5 text-right font-label-lg text-label-lg text-primary tabular-nums whitespace-nowrap px-2">$2,200.00 MXN</td><td class="py-3.5 text-right whitespace-nowrap px-2"><div class="inline-flex items-center justify-end gap-1.5"><button class="inline-flex items-center gap-1.5 px-3 h-9 rounded-lg border border-outline text-primary hover:bg-surface-container transition-all duration-150 font-label-sm text-label-sm" onclick="verComprobante(&#39;FOL-2026-004655&#39;, &#39;01/09/2026&#39;, &#39;$1,896.55 MXN&#39;, &#39;$303.45 MXN&#39;, &#39;$2,200.00 MXN&#39;)" type="button"><span class="material-symbols-outlined text-[16px]">visibility</span><span>Ver comprobante</span></button><button class="inline-flex items-center gap-1.5 px-3 h-9 rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-all duration-150 font-label-sm text-label-sm" onclick="descargarPdf(&#39;FOL-2026-004655&#39;)" type="button"><span class="material-symbols-outlined text-[16px]">download</span><span>Descargar PDF</span></button></div></td></tr><tr class="bg-surface-container-lowest hover:bg-surface-container-low/70 transition-colors duration-150" data-folio="FOL-2026-004590"><td class="py-3.5 font-label-lg text-label-lg text-primary whitespace-nowrap px-2">FOL-2026-004590</td><td class="py-3.5 text-on-surface-variant px-2">19/08/2026</td><td class="py-3.5 text-right tabular-nums whitespace-nowrap px-2">$413.79 MXN</td><td class="py-3.5 text-right tabular-nums whitespace-nowrap px-2">$66.21 MXN</td><td class="py-3.5 text-right font-label-lg text-label-lg text-primary tabular-nums whitespace-nowrap px-2">$480.00 MXN</td><td class="py-3.5 text-right whitespace-nowrap px-2"><div class="inline-flex items-center justify-end gap-1.5"><button class="inline-flex items-center gap-1.5 px-3 h-9 rounded-lg border border-outline text-primary hover:bg-surface-container transition-all duration-150 font-label-sm text-label-sm" onclick="verComprobante(&#39;FOL-2026-004590&#39;, &#39;19/08/2026&#39;, &#39;$413.79 MXN&#39;, &#39;$66.21 MXN&#39;, &#39;$480.00 MXN&#39;)" type="button"><span class="material-symbols-outlined text-[16px]">visibility</span><span>Ver comprobante</span></button></div></td></tr><tr class="bg-surface-container-low/60 hover:bg-surface-container-low transition-colors duration-150" data-folio="FOL-2026-004512"><td class="py-3.5 font-label-lg text-label-lg text-primary whitespace-nowrap px-2">FOL-2026-004512</td><td class="py-3.5 text-on-surface-variant px-2">07/08/2026</td><td class="py-3.5 text-right tabular-nums whitespace-nowrap px-2">$948.28 MXN</td><td class="py-3.5 text-right tabular-nums whitespace-nowrap px-2">$151.72 MXN</td><td class="py-3.5 text-right font-label-lg text-label-lg text-primary tabular-nums whitespace-nowrap px-2">$1,100.00 MXN</td><td class="py-3.5 text-right whitespace-nowrap px-2"><div class="inline-flex items-center justify-end gap-1.5"><button class="inline-flex items-center gap-1.5 px-3 h-9 rounded-lg border border-outline text-primary hover:bg-surface-container transition-all duration-150 font-label-sm text-label-sm" onclick="verComprobante(&#39;FOL-2026-004512&#39;, &#39;07/08/2026&#39;, &#39;$948.28 MXN&#39;, &#39;$151.72 MXN&#39;, &#39;$1,100.00 MXN&#39;)" type="button"><span class="material-symbols-outlined text-[16px]">visibility</span><span>Ver comprobante</span></button><button class="inline-flex items-center gap-1.5 px-3 h-9 rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-all duration-150 font-label-sm text-label-sm" onclick="descargarPdf(&#39;FOL-2026-004512&#39;)" type="button"><span class="material-symbols-outlined text-[16px]">download</span><span>Descargar PDF</span></button></div></td></tr></tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="flex flex-wrap items-center justify-between gap-4 mt-5 pt-4 border-t border-outline-variant/60">
+<p class="font-body-md text-body-md text-on-surface-variant">Mostrando <span class="font-label-lg text-on-surface">6</span> de <span class="font-label-lg text-on-surface">24</span> comprobantes</p>
+<div class="flex items-center gap-2">
+<button class="px-3 h-9 rounded-lg border border-outline-variant text-on-surface-variant/50 font-label-sm text-label-sm cursor-not-allowed" disabled type="button">Anterior</button>
+<button class="w-9 h-9 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm" type="button">1</button>
+<button class="w-9 h-9 rounded-lg border border-outline-variant text-on-surface hover:bg-surface-container font-label-sm text-label-sm" type="button">2</button>
+<button class="w-9 h-9 rounded-lg border border-outline-variant text-on-surface hover:bg-surface-container font-label-sm text-label-sm" type="button">3</button>
+<button class="w-9 h-9 rounded-lg border border-outline-variant text-on-surface hover:bg-surface-container font-label-sm text-label-sm" type="button">4</button>
+<button class="px-3 h-9 rounded-lg border border-outline text-primary hover:bg-surface-container font-label-sm text-label-sm" type="button">Siguiente</button>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Modal Detalle de Comprobante -->
+<div aria-labelledby="modalTitle" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/40 p-4" id="comprobanteModal" role="dialog">
+<div class="bg-surface-container-lowest rounded-xl w-full max-w-md p-6 shadow-[0_8px_24px_rgba(0,28,61,0.12)] border border-outline-variant">
+<div class="flex items-center justify-between pb-4 border-b border-outline-variant">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary" id="modalTitle">Detalle del comprobante</h3>
+<p class="font-label-sm text-label-sm text-secondary mt-0.5" id="modalFolio"></p>
+</div>
+<button class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors" onclick="cerrarModal()" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="py-5 space-y-3 font-body-md text-body-md">
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Fecha de emisión</span>
+<span class="text-on-surface font-medium text-right" id="modalFecha"></span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Subtotal</span>
+<span class="text-on-surface tabular-nums" id="modalSubtotal"></span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">IVA</span>
+<span class="text-on-surface tabular-nums" id="modalIva"></span>
+</div>
+<div class="flex justify-between pt-3 border-t border-outline-variant">
+<span class="font-label-lg text-label-lg text-primary">Monto total</span>
+<span class="font-headline-sm text-headline-sm text-primary tabular-nums" id="modalTotal"></span>
+</div>
+</div>
+<div class="flex justify-end gap-3 pt-2">
+<button class="px-4 h-10 rounded-lg border border-outline text-primary hover:bg-surface-container font-label-lg text-label-lg transition-all duration-150" onclick="cerrarModal()" type="button">Cerrar</button>
+</div>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-lg bg-primary-container text-on-primary shadow-[0_8px_24px_rgba(0,28,61,0.12)] font-body-md text-body-md" id="toast">
+<span class="material-symbols-outlined text-[20px] text-secondary-container">check_circle</span>
+<span id="toastMessage"></span>
+</div>
+<script>
+    const searchInput = document.getElementById('searchFolio');
+    const rows = document.querySelectorAll('#comprobantesBody tr');
+
+    searchInput.addEventListener('input', (e) => {
+      const term = e.target.value.trim().toLowerCase();
+      rows.forEach((row) => {
+        const folio = row.getAttribute('data-folio').toLowerCase();
+        row.style.display = folio.includes(term) ? '' : 'none';
+      });
+    });
+
+    function verComprobante(folio, fecha, subtotal, iva, total) {
+      document.getElementById('modalFolio').textContent = folio;
+      document.getElementById('modalFecha').textContent = fecha;
+      document.getElementById('modalSubtotal').textContent = subtotal;
+      document.getElementById('modalIva').textContent = iva;
+      document.getElementById('modalTotal').textContent = total;
+      const modal = document.getElementById('comprobanteModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function cerrarModal() {
+      const modal = document.getElementById('comprobanteModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function descargarPdf(folio) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMessage').textContent = `Descargando PDF del comprobante ${folio}...`;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+  </script>
+</body></html>

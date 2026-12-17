@@ -1,0 +1,405 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Inicio · Clínica Veterinaria</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#b47858",
+            "primary-fixed-dim": "#afc8f2",
+            "on-secondary-fixed": "#001d32",
+            "secondary-fixed": "#cde5ff",
+            "primary": "#000511",
+            "outline-variant": "#c4c6cf",
+            "background": "#faf9fc",
+            "surface-container-low": "#f4f3f6",
+            "danger": "#ba1a1a",
+            "inverse-surface": "#2f3033",
+            "on-tertiary-fixed-variant": "#6a3a20",
+            "on-tertiary-fixed": "#341100",
+            "on-surface": "#1a1c1e",
+            "primary-fixed": "#d5e3ff",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e9e7eb",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf9fc",
+            "secondary-container": "#8fc9ff",
+            "tertiary-container": "#381300",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#0e0200",
+            "secondary-fixed-dim": "#95ccff",
+            "surface": "#faf9fc",
+            "on-surface-variant": "#44474e",
+            "inverse-on-surface": "#f2f0f4",
+            "on-primary-fixed-variant": "#2f476b",
+            "warning": "#b26a00",
+            "on-secondary-container": "#035584",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "success": "#2e7d32",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcb",
+            "surface-dim": "#dbd9dd",
+            "info": "#0b6bcb",
+            "surface-container-highest": "#e3e2e5",
+            "on-primary-container": "#6f87ae",
+            "surface-tint": "#485f84",
+            "on-secondary-fixed-variant": "#004a75",
+            "surface-variant": "#e3e2e5",
+            "primary-container": "#001e40",
+            "tertiary-fixed-dim": "#fdb793",
+            "on-primary-fixed": "#001b3b",
+            "secondary": "#1f6393",
+            "outline": "#74777f",
+            "surface-container": "#efedf1",
+            "on-background": "#1a1c1e",
+            "inverse-primary": "#afc8f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Inter", "sans-serif"],
+            "headline-sm": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "headline-md": ["Inter", "sans-serif"],
+            "label-lg": ["Inter", "sans-serif"],
+            "headline-xl": ["Inter", "sans-serif"],
+            "body-sm": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-lg": ["Inter", "sans-serif"]
+          },
+          "fontSize": {
+            "label-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "600" }],
+            "headline-sm": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "600" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "700" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "400" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', sans-serif;
+    }
+    .card-elevation {
+      box-shadow: 0 1px 3px rgba(0, 28, 61, 0.08);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen">
+<!-- SideNavBar (Fija 260 px) -->
+<aside class="fixed left-0 top-0 bottom-0 z-30 bg-primary-container dark:bg-primary flex flex-col justify-between h-full px-4 py-6" style="width: 260px; background-color: rgb(0, 51, 102);">
+<div>
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2 mb-8">
+<div class="w-10 h-10 rounded-lg bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="local_hospital" style="font-variation-settings: &#39;FILL&#39; 1;">local_hospital</span>
+</div>
+<div class="min-w-0">
+<p class="font-headline-sm text-headline-sm text-on-primary truncate">Clínica Veterinaria</p>
+<p class="font-body-sm text-body-sm text-on-primary-container truncate">Portal del cliente</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Navegación principal" class="flex flex-col gap-1.5">
+<a class="flex items-center gap-3 px-3 py-2.5 bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-lg font-label-lg text-label-lg transition-all duration-150" href="/inicio">
+<span class="material-symbols-outlined text-xl" data-icon="home" style="font-variation-settings: &#39;FILL&#39; 1;">home</span>
+<span>Inicio</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface rounded-lg font-label-lg text-label-lg transition-all duration-150" href="/mis-mascotas">
+<span class="material-symbols-outlined text-xl" data-icon="pets">pets</span>
+<span>Mis mascotas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface rounded-lg font-label-lg text-label-lg transition-all duration-150" href="/reservar-cita">
+<span class="material-symbols-outlined text-xl" data-icon="calendar_add_on">calendar_add_on</span>
+<span>Reservar cita</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface rounded-lg font-label-lg text-label-lg transition-all duration-150" href="/mis-citas">
+<span class="material-symbols-outlined text-xl" data-icon="event_note">event_note</span>
+<span>Mis citas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface rounded-lg font-label-lg text-label-lg transition-all duration-150" href="/pagos">
+<span class="material-symbols-outlined text-xl" data-icon="payments">payments</span>
+<span>Pagos</span>
+</a>
+</nav>
+</div>
+<!-- Footer Clinic Badge -->
+<div class="px-3 py-3 rounded-lg bg-on-primary-fixed-variant/30 text-on-primary">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-base text-secondary-fixed" data-icon="verified_user">verified_user</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed">Atención certificada</span>
+</div>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim">Expediente clínico sincronizado en tiempo real.</p>
+</div>
+</aside>
+<!-- Main Wrapper -->
+<div class="min-h-screen flex flex-col" style="padding-left: 260px;">
+<!-- TopNavBar (Cabecera superior 64 px) -->
+<header class="sticky top-0 z-20 bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none flex justify-between items-center w-full px-8 h-16">
+<div class="flex items-center gap-3">
+<h1 class="font-headline-md text-headline-md text-primary dark:text-inverse-primary font-bold tracking-tight">Clínica Veterinaria</h1>
+</div>
+<div class="flex items-center gap-4">
+<a class="flex items-center gap-2 px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="/perfil">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-label-sm text-label-sm shrink-0">MG</div>
+<span>Perfil</span>
+</a>
+<button class="flex items-center gap-2 px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="logout">logout</span>
+<span>Cerrar sesión</span>
+</button>
+</div>
+</header>
+<!-- Main Content (Máximo 1200 px, márgenes 32 px) -->
+<main class="flex-1 w-full mx-auto px-8 py-8" style="max-width: 1200px;">
+<!-- 1) Saludo -->
+<section class="mb-8 flex flex-wrap items-end justify-between gap-4">
+<div>
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-1">Portal del cliente</p>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Hola, Mariana González Ortega</h2>
+</div>
+<a class="inline-flex items-center gap-2 h-10 px-5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-all duration-150" href="/reservar-cita">
+<span class="material-symbols-outlined text-lg" data-icon="calendar_add_on">calendar_add_on</span>
+<span>Reservar cita</span>
+</a>
+</section>
+<!-- Bento Grid Principal: Próxima cita (8 cols) + Accesos rápidos (4 cols) -->
+<div class="grid grid-cols-12 gap-6 mb-8">
+<!-- 2) Tarjeta destacada "Próxima cita" -->
+<section class="col-span-12 lg:col-span-8 bg-surface-container-lowest rounded-xl p-6 card-elevation flex flex-col justify-between">
+<div>
+<div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="event_available">event_available</span>
+<h3 class="font-headline-md text-headline-md text-on-surface whitespace-nowrap">Próxima cita</h3>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded font-label-sm text-label-sm" style="background-color: #e2f2e7; color: #145c24;">Confirmada</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">Folio: CITA-2026-123</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="space-y-4">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-1">Paciente y servicio</p>
+<p class="font-headline-lg text-headline-lg text-on-surface">Luna</p>
+<p class="font-body-md text-body-md text-secondary font-medium">Consulta general</p>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-lg text-secondary" data-icon="medical_services">medical_services</span>
+<span class="font-body-md text-body-md">Dr. Alejandro Ruiz</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-4 flex flex-col justify-between space-y-3">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-lg text-primary-container mt-0.5" data-icon="schedule">schedule</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Fecha y hora</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">Viernes 2 de octubre de 2026 a las 10:30</p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/50">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Origen de reserva</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-sm" data-icon="language">language</span>
+                    Web
+                  </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Aviso de saldoPendiente -->
+<div class="flex flex-wrap items-center justify-between gap-4 px-4 py-3 rounded-lg" style="background-color: #f9eedc; color: #6b3f00;">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-xl" data-icon="account_balance_wallet">account_balance_wallet</span>
+<p class="font-body-md text-body-md">
+                Tienes un saldo pendiente de <strong class="font-semibold">$450.00 MXN</strong> correspondiente a servicios previos.
+              </p>
+</div>
+<a class="font-label-lg text-label-lg underline hover:opacity-80 transition-opacity" href="/pagos">Pagar ahora</a>
+</div>
+</section>
+<!-- 5) Accesos rápidos -->
+<section class="col-span-12 lg:col-span-4 bg-surface-container-lowest rounded-xl p-6 card-elevation flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Accesos rápidos</h3>
+<div class="grid grid-cols-2 gap-3">
+<a class="flex flex-col items-start justify-between p-4 rounded-lg bg-surface-container-low hover:bg-secondary-fixed/50 transition-all duration-150 group" href="/reservar-cita">
+<span class="material-symbols-outlined text-2xl text-primary-container mb-3" data-icon="calendar_add_on">calendar_add_on</span>
+<span class="font-label-lg text-label-lg text-on-surface">Reservar cita</span>
+</a>
+<a class="flex flex-col items-start justify-between p-4 rounded-lg bg-surface-container-low hover:bg-secondary-fixed/50 transition-all duration-150 group" href="/mis-citas">
+<span class="material-symbols-outlined text-2xl text-primary-container mb-3" data-icon="event_note">event_note</span>
+<span class="font-label-lg text-label-lg text-on-surface">Mis citas</span>
+</a>
+<a class="flex flex-col items-start justify-between p-4 rounded-lg bg-surface-container-low hover:bg-secondary-fixed/50 transition-all duration-150 group" href="/pagos">
+<span class="material-symbols-outlined text-2xl text-primary-container mb-3" data-icon="payments">payments</span>
+<span class="font-label-lg text-label-lg text-on-surface">Pagos</span>
+</a>
+<a class="flex flex-col items-start justify-between p-4 rounded-lg bg-surface-container-low hover:bg-secondary-fixed/50 transition-all duration-150 group" href="/perfil">
+<span class="material-symbols-outlined text-2xl text-primary-container mb-3" data-icon="person">person</span>
+<span class="font-label-lg text-label-lg text-on-surface">Perfil</span>
+</a>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-4">Gestiona tus citas, pagos e información personal en un clic.</p>
+</section>
+</div>
+<!-- 3) Recordatorios + 6) Datos de la clínica -->
+<div class="grid grid-cols-12 gap-6 mb-8">
+<!-- Recordatorios -->
+<section class="col-span-12 lg:col-span-7 bg-surface-container-lowest rounded-xl p-6 card-elevation">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="notifications_active">notifications_active</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Recordatorios</h3>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Próximas dosis</span>
+</div>
+<div class="space-y-3">
+<!-- Recordatorio 1: <= 7 días (destacado en ámbar #f9eedc/#6b3f00) -->
+<div class="flex flex-wrap items-center justify-between gap-4 p-4 rounded-lg border border-outline-variant/60 bg-surface">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-fixed" data-icon="vaccines">vaccines</span>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-0.5">
+<span class="font-label-sm text-label-sm text-secondary">Refuerzo</span>
+<span class="text-on-surface-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface">Luna</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-medium">Vacuna Séxtuple Canina</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Fecha programada: 5 de octubre de 2026</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded font-label-sm text-label-sm shrink-0 whitespace-nowrap" style="background-color: rgb(249, 238, 220); color: rgb(107, 63, 0);">En 3 días</span>
+</div>
+<!-- Recordatorio 2: > 7 días -->
+<div class="flex flex-wrap items-center justify-between gap-4 p-4 rounded-lg border border-outline-variant/60 bg-surface">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="medication">medication</span>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-0.5">
+<span class="font-label-sm text-label-sm text-secondary">Desparasitación</span>
+<span class="text-on-surface-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface">Milo</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-medium">Desparasitación Interna Trimestral</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Fecha programada: 16 de octubre de 2026</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm shrink-0 whitespace-nowrap">En 14 días</span>
+</div>
+</div>
+</section>
+<!-- Datos de la clínica -->
+<section class="col-span-12 lg:col-span-5 bg-surface-container-lowest rounded-xl p-6 card-elevation flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-2 mb-4">
+<h3 class="font-headline-md text-headline-md text-on-surface whitespace-nowrap">Datos de la clínica</h3>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-error-container text-on-error-container font-label-sm text-label-sm"><span class="material-symbols-outlined text-sm" data-icon="emergency" style="font-variation-settings: &#34;FILL&#34; 1;">emergency</span>
+                Guardia de urgencias 24/7
+              </span>
+</div>
+<div class="space-y-3">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-lg text-secondary mt-0.5" data-icon="schedule">schedule</span>
+<div class="font-body-md text-body-md">
+<p class="text-on-surface"><span class="font-medium">Lun - Vie:</span> 08:00 - 20:00</p>
+<p class="text-on-surface-variant"><span class="font-medium">Sábado:</span> 09:00 - 15:00</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-lg text-secondary" data-icon="call">call</span>
+<span class="font-body-md text-body-md text-on-surface">+52 55 4123 8900</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-lg text-secondary" data-icon="chat">chat</span>
+<span class="font-body-md text-body-md text-on-surface">WhatsApp: +52 55 9876 5432</span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/50 flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">¿Necesitas atención inmediata?</span>
+<a class="font-label-lg text-label-lg text-secondary hover:underline" href="tel:+525541238900">Llamar ahora</a>
+</div>
+</section>
+</div>
+<!-- 4) Resumen "Mis mascotas" (máximo 4 tarjetas) con enlace "Ver todas" -->
+<section>
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-headline-md text-headline-md text-on-surface">Mis mascotas</h3>
+<a class="inline-flex items-center gap-1 font-label-lg text-label-lg text-secondary hover:underline" href="/mis-mascotas">
+<span>Ver todas</span>
+<span class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Mascota 1: Luna -->
+<a class="bg-surface-container-lowest rounded-xl p-5 card-elevation flex items-center gap-4 hover:bg-surface-container-low transition-all duration-150" href="/mis-mascotas/luna">
+<div class="w-16 h-16 rounded-xl bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-headline-md text-headline-md shrink-0">L</div>
+<div class="min-w-0">
+<p class="font-headline-sm text-headline-sm text-on-surface truncate">Luna</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Canino · Golden Retriever</p>
+<p class="font-body-sm text-body-sm text-secondary mt-1">3 años · 28.5 kg</p>
+</div>
+</a>
+<!-- Mascota 2: Milo -->
+<a class="bg-surface-container-lowest rounded-xl p-5 card-elevation flex items-center gap-4 hover:bg-surface-container-low transition-all duration-150" href="/mis-mascotas/milo">
+<div class="w-16 h-16 rounded-xl bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-headline-md text-headline-md shrink-0">M</div>
+<div class="min-w-0">
+<p class="font-headline-sm text-headline-sm text-on-surface truncate">Milo</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Felino · Europeo Común</p>
+<p class="font-body-sm text-body-sm text-secondary mt-1">2 años · 4.2 kg</p>
+</div>
+</a>
+<!-- Mascota 3: Rocco -->
+<a class="bg-surface-container-lowest rounded-xl p-5 card-elevation flex items-center gap-4 hover:bg-surface-container-low transition-all duration-150" href="/mis-mascotas/rocco">
+<div class="w-16 h-16 rounded-xl bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-headline-md text-headline-md shrink-0">M</div>
+<div class="min-w-0">
+<p class="font-headline-sm text-headline-sm text-on-surface truncate">Max</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Canino · Bulldog Francés</p>
+<p class="font-body-sm text-body-sm text-secondary mt-1">5 años · 11.8 kg</p>
+</div>
+</a>
+</div>
+</section>
+</main>
+</div>
+
+
+</body></html>

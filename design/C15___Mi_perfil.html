@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Mi perfil · Clínica Veterinaria</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#b47858",
+            "primary-fixed-dim": "#afc8f2",
+            "on-secondary-fixed": "#001d32",
+            "secondary-fixed": "#cde5ff",
+            "primary": "#000511",
+            "outline-variant": "#c4c6cf",
+            "background": "#faf9fc",
+            "surface-container-low": "#f4f3f6",
+            "danger": "#ba1a1a",
+            "inverse-surface": "#2f3033",
+            "on-tertiary-fixed-variant": "#6a3a20",
+            "on-tertiary-fixed": "#341100",
+            "on-surface": "#1a1c1e",
+            "primary-fixed": "#d5e3ff",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e9e7eb",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf9fc",
+            "secondary-container": "#8fc9ff",
+            "tertiary-container": "#381300",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#0e0200",
+            "secondary-fixed-dim": "#95ccff",
+            "surface": "#faf9fc",
+            "on-surface-variant": "#44474e",
+            "inverse-on-surface": "#f2f0f4",
+            "on-primary-fixed-variant": "#2f476b",
+            "warning": "#b26a00",
+            "on-secondary-container": "#035584",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "success": "#2e7d32",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcb",
+            "surface-dim": "#dbd9dd",
+            "info": "#0b6bcb",
+            "surface-container-highest": "#e3e2e5",
+            "on-primary-container": "#6f87ae",
+            "surface-tint": "#485f84",
+            "on-secondary-fixed-variant": "#004a75",
+            "surface-variant": "#e3e2e5",
+            "primary-container": "#001e40",
+            "tertiary-fixed-dim": "#fdb793",
+            "on-primary-fixed": "#001b3b",
+            "secondary": "#1f6393",
+            "outline": "#74777f",
+            "surface-container": "#efedf1",
+            "on-background": "#1a1c1e",
+            "inverse-primary": "#afc8f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "sans": ["Inter", "sans-serif"],
+            "label-sm": ["Inter", "sans-serif"],
+            "headline-sm": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "headline-md": ["Inter", "sans-serif"],
+            "label-lg": ["Inter", "sans-serif"],
+            "headline-xl": ["Inter", "sans-serif"],
+            "body-sm": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-lg": ["Inter", "sans-serif"]
+          },
+          "fontSize": {
+            "label-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "600" }],
+            "headline-sm": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "600" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "700" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "400" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-sans antialiased min-h-screen">
+<!-- SideNavBar (260px fixed) -->
+<aside class="fixed left-0 top-0 bottom-0 w-[260px] bg-primary-container dark:bg-primary z-30">
+<div class="flex flex-col justify-between h-full px-4 py-6">
+<div class="space-y-8">
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2">
+<img alt="Logotipo de la clínica veterinaria" class="w-10 h-10 rounded-lg object-cover shrink-0 bg-surface-container-lowest/10" data-alt="Minimalist clinical veterinary clinic emblem featuring a refined geometric shield and subtle paw silhouette in crisp white and deep navy blue, representing high-precision medical care, clean modern corporate aesthetic, flat vector style on a solid deep navy background." src="https://lh3.googleusercontent.com/aida/ALJJyrDv5Q7otw-hCjVaZ4wm3sY3olFhIxBcHC8s7BRFEQRsrwSjgLd-bo4VN6DETo7HWT1-cX_1y-YfORRSCkm_1E7bfLYbU5EQDM0D33tDgycse8xuUq2Yn16STYxSAv-A2DZxWIm1txokwEFsvUDQpCHu5bmdZFRlLzm-fBBKzXjFC4uLpwXr4fOSegBpomAQ4_uLC61OjW9g0TDd6cbPDByDItSnbYVKjQU6vmg9rvjrJwY" data-stitch-original-src="f7a83fe1ab6a6501===../../assets/9bab12c7c8947033300d97892f512ab5f15399416402a6943e999194be025bad.jpg">
+<div class="min-w-0">
+<p class="font-headline-sm text-headline-sm text-on-primary dark:text-inverse-on-surface leading-tight truncate">Clínica Veterinaria</p>
+<p class="font-body-sm text-body-sm text-on-primary-container">Portal del cliente</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Navegación principal" class="space-y-1">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-lg text-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">home</span>
+<span>Inicio</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-lg text-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">pets</span>
+<span>Mis mascotas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-lg text-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">calendar_add_on</span>
+<span>Reservar cita</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-lg text-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">event_note</span>
+<span>Mis citas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-lg text-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+<span>Pagos</span>
+</a>
+</nav>
+</div>
+<!-- Subtle Clinic Support Footer -->
+<div class="px-3 py-3 rounded-lg bg-on-primary/5 border border-on-primary/10">
+<p class="font-label-sm text-label-sm text-on-primary">Atención clínica</p>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim mt-0.5">Lun – Sáb · 08:00 a 20:00 h</p>
+</div>
+</div>
+</aside>
+<!-- Main Shell Wrapper -->
+<div class="pl-[260px] min-h-screen flex flex-col">
+<!-- TopNavBar (64px) -->
+<header class="sticky top-0 z-20 bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-8 h-16">
+<div class="flex items-center gap-3">
+<span class="font-headline-md text-headline-md font-bold tracking-tight text-primary dark:text-inverse-primary">Clínica Veterinaria</span>
+</div>
+<div class="flex items-center gap-4">
+<a aria-current="page" class="flex items-center gap-2.5 px-3 py-1.5 rounded-lg bg-secondary-container/40 text-primary dark:text-inverse-primary font-label-lg text-label-lg transition-all duration-150" href="/perfil">
+<span aria-hidden="true" class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm">MG</span>
+<span>Perfil</span>
+</a>
+<button class="flex items-center gap-2 px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all duration-150" onclick="handleLogout()" type="button">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+<span>Cerrar sesión</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-8 py-8">
+<!-- Page Header -->
+<div class="mb-8">
+<h1 class="font-headline-xl text-headline-xl text-on-surface">Mi perfil</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Administra tus datos personales, seguridad de acceso y consentimiento de privacidad.</p>
+</div>
+<!-- Profile Sections Grid -->
+<div class="space-y-8">
+<!-- Section 1: Datos del responsable -->
+<section aria-labelledby="section-responsable" class="bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_1px_3px_rgba(0,28,61,0.08)]">
+<div class="flex items-start justify-between gap-4 mb-6">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface" id="section-responsable">Datos del responsable</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Información de contacto utilizada para recordatorios de citas y facturación.</p>
+</div>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+              Titular verificado
+            </span>
+</div>
+<form class="space-y-6" id="profile-form" onsubmit="handleSaveProfile(event)">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-2" for="nombreCompleto">Nombre completo</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-150" id="nombreCompleto" name="nombreCompleto" required type="text" value="Mariana González Ortega">
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-2" for="telefono">Teléfono (10 dígitos)</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-150" id="telefono" maxlength="10" name="telefono" pattern="[0-9]{10}" required type="tel" value="5541289034">
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-2" for="correoElectronico">Correo electrónico</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-150" id="correoElectronico" name="correoElectronico" required type="email" value="mariana.gonzalez@correo.com">
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-2" for="direccion">Dirección</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-150" id="direccion" name="direccion" required type="text" value="Av. Álvaro Obregón 185, Col. Roma Norte, Cuauhtémoc">
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<p class="font-body-sm text-body-sm text-success hidden" id="profile-feedback" role="status">Cambios guardados correctamente.</p>
+<div class="ml-auto">
+<button class="h-10 px-6 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-all duration-150" type="submit">
+                  Guardar cambios
+                </button>
+</div>
+</div>
+</form>
+</section>
+<!-- Section 2 & 3: Seguridad + Privacidad -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Section 2: Seguridad -->
+<section aria-labelledby="section-seguridad" class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_1px_3px_rgba(0,28,61,0.08)]">
+<div class="mb-6">
+<h2 class="font-headline-md text-headline-md text-on-surface" id="section-seguridad">Seguridad</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Actualiza tu contraseña periódicamente para proteger el acceso a tu cuenta.</p>
+</div>
+<form class="space-y-4" id="password-form" onsubmit="handlePasswordUpdate(event)">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-2" for="currentPassword">Contraseña actual</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-150" id="currentPassword" name="currentPassword" placeholder="Ingresa tu contraseña actual" required type="password">
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-2" for="newPassword">Nueva contraseña</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-150" id="newPassword" minlength="8" name="newPassword" placeholder="Mínimo 8 caracteres" required type="password">
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-2" for="confirmPassword">Confirmar nueva contraseña</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline bg-surface-container-lowest font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-150" id="confirmPassword" minlength="8" name="confirmPassword" placeholder="Repite la nueva contraseña" required type="password">
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<p class="font-body-sm text-body-sm hidden" id="password-feedback" role="status"></p>
+<div class="ml-auto">
+<button class="h-10 px-5 rounded-lg border border-outline text-primary font-label-lg text-label-lg hover:bg-surface-container-low transition-all duration-150" type="submit">
+                    Actualizar contraseña
+                  </button>
+</div>
+</div>
+</form>
+</section>
+<!-- Section 3: Privacidad -->
+<section aria-labelledby="section-privacidad" class="lg:col-span-5 bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_1px_3px_rgba(0,28,61,0.08)] flex flex-col justify-between">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface" id="section-privacidad">Privacidad</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Registro de consentimiento sobre el tratamiento de tus datos personales.</p>
+<dl class="mt-6 space-y-4">
+<div class="p-4 rounded-lg bg-surface-container-low">
+<dt class="font-label-sm text-label-sm text-on-surface-variant">Versión del aviso aceptada</dt>
+<dd class="font-headline-sm text-headline-sm text-on-surface mt-1">Versión 2.2 · Vigente</dd>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low">
+<dt class="font-label-sm text-label-sm text-on-surface-variant">Fecha y hora del consentimiento</dt>
+<dd class="font-body-md text-body-md text-on-surface mt-1">14 de marzo de 2025, 10:42 h</dd>
+</div>
+</dl>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-all duration-150" href="#">
+<span>Ver aviso de privacidad completo</span>
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</a>
+</div>
+</section>
+</div>
+<!-- Session Action Bar -->
+<div class="flex items-center justify-between bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_1px_3px_rgba(0,28,61,0.08)]">
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface">Sesión activa</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Cierra tu sesión si estás utilizando un equipo compartido.</p>
+</div>
+<button class="h-10 px-5 rounded-lg bg-danger text-on-error font-label-lg text-label-lg hover:opacity-90 transition-all duration-150 inline-flex items-center gap-2" onclick="handleLogout()" type="button">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+<span>Cerrar sesión</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+<script>
+    function handleSaveProfile(event) {
+      event.preventDefault();
+      const feedback = document.getElementById('profile-feedback');
+      feedback.classList.remove('hidden');
+      setTimeout(() => {
+        feedback.classList.add('hidden');
+      }, 3000);
+    }
+
+    function handlePasswordUpdate(event) {
+      event.preventDefault();
+      const newPass = document.getElementById('newPassword').value;
+      const confirmPass = document.getElementById('confirmPassword').value;
+      const feedback = document.getElementById('password-feedback');
+
+      feedback.classList.remove('hidden', 'text-success', 'text-danger');
+      if (newPass !== confirmPass) {
+        feedback.textContent = 'Las contraseñas nuevas no coinciden.';
+        feedback.classList.add('text-danger');
+        return;
+      }
+
+      feedback.textContent = 'Contraseña actualizada correctamente.';
+      feedback.classList.add('text-success');
+      event.target.reset();
+    }
+
+    function handleLogout() {
+      window.location.href = '/login';
+    }
+  </script>
+</body></html>

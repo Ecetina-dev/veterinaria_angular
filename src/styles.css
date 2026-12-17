@@ -1,0 +1,283 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-on-error: #ffffff;
+  --color-on-tertiary-container: #b47858;
+  --color-primary-fixed-dim: #afc8f2;
+  --color-on-secondary-fixed: #001d32;
+  --color-secondary-fixed: #cde5ff;
+  --color-primary: #000511;
+  --color-outline-variant: #c4c6cf;
+  --color-background: #faf9fc;
+  --color-surface-container-low: #f4f3f6;
+  --color-danger: #ba1a1a;
+  --color-inverse-surface: #2f3033;
+  --color-on-tertiary-fixed-variant: #6a3a20;
+  --color-on-tertiary-fixed: #341100;
+  --color-on-surface: #1a1c1e;
+  --color-primary-fixed: #d5e3ff;
+  --color-error: #ba1a1a;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #e9e7eb;
+  --color-on-secondary: #ffffff;
+  --color-surface-bright: #faf9fc;
+  --color-secondary-container: #8fc9ff;
+  --color-tertiary-container: #381300;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary: #0e0200;
+  --color-secondary-fixed-dim: #95ccff;
+  --color-surface: #faf9fc;
+  --color-on-surface-variant: #44474e;
+  --color-inverse-on-surface: #f2f0f4;
+  --color-on-primary-fixed-variant: #2f476b;
+  --color-warning: #b26a00;
+  --color-on-secondary-container: #035584;
+  --color-error-container: #ffdad6;
+  --color-on-primary: #ffffff;
+  --color-success: #2e7d32;
+  --color-on-error-container: #93000a;
+  --color-tertiary-fixed: #ffdbcb;
+  --color-surface-dim: #dbd9dd;
+  --color-info: #0b6bcb;
+  --color-surface-container-highest: #e3e2e5;
+  --color-on-primary-container: #6f87ae;
+  --color-surface-tint: #485f84;
+  --color-on-secondary-fixed-variant: #004a75;
+  --color-surface-variant: #e3e2e5;
+  --color-primary-container: #001e40;
+  --color-tertiary-fixed-dim: #fdb793;
+  --color-on-primary-fixed: #001b3b;
+  --color-secondary: #1f6393;
+  --color-outline: #74777f;
+  --color-surface-container: #efedf1;
+  --color-on-background: #1a1c1e;
+  --color-inverse-primary: #afc8f2;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --badge-confirmed-bg: #e2f2e7;
+  --badge-confirmed-fg: #1b5e20;
+  --badge-pending-bg: #f9eedc;
+  --badge-pending-fg: #6b3f00;
+  --badge-attended-bg: #e1edfa;
+  --badge-attended-fg: #0b4a8b;
+  --badge-cancelled-bg: #ffdad6;
+  --badge-cancelled-fg: #93000a;
+  --badge-neutral-bg: #efedf1;
+  --badge-neutral-fg: #44474e;
+  --banner-warning-bg: #f9eedc;
+  --banner-warning-border: #d8c2a0;
+  --banner-warning-fg: #6b3f00;
+}
+
+html.dark {
+  color-scheme: dark;
+  --color-background: #0b111b;
+  --color-surface: #0f1723;
+  --color-surface-bright: #131d2d;
+  --color-surface-dim: #090e16;
+  --color-surface-variant: #1f2c40;
+  --color-surface-container-lowest: #131c29;
+  --color-surface-container-low: #182334;
+  --color-surface-container: #1f2c40;
+  --color-surface-container-high: #27364d;
+  --color-surface-container-highest: #31425d;
+
+  --color-on-background: #e8eef7;
+  --color-on-surface: #edf2f9;
+  --color-on-surface-variant: #a8b6cb;
+  --color-outline: #52647f;
+  --color-outline-variant: #273549;
+
+  --color-primary: #93c5fd;
+  --color-on-primary: #041b36;
+  --color-primary-container: #7cb5f9;
+  --color-on-primary-container: #041b36;
+  --color-primary-fixed: #1b3456;
+  --color-on-primary-fixed: #d3e5ff;
+  --color-primary-fixed-dim: #8cb6e8;
+  --color-on-primary-fixed-variant: #b8d6ff;
+
+  --color-secondary: #67b8f7;
+  --color-on-secondary: #041e33;
+  --color-secondary-container: #1d4b75;
+  --color-on-secondary-container: #d8ecff;
+  --color-secondary-fixed: #163a5c;
+  --color-on-secondary-fixed: #cde5ff;
+  --color-secondary-fixed-dim: #467eb0;
+  --color-on-secondary-fixed-variant: #b8dcff;
+
+  --color-tertiary: #ffd5c2;
+  --color-on-tertiary: #2c1306;
+  --color-tertiary-container: #4a2918;
+  --color-on-tertiary-container: #ffdbcb;
+  --color-tertiary-fixed: #3b2416;
+  --color-on-tertiary-fixed: #ffdfcc;
+  --color-tertiary-fixed-dim: #73462c;
+  --color-on-tertiary-fixed-variant: #ffd0b5;
+
+  --color-error: #fca5a5;
+  --color-danger: #f87171;
+  --color-on-error: #450a0a;
+  --color-error-container: #4c1418;
+  --color-on-error-container: #ffd8d4;
+
+  --color-success: #4ade80;
+  --color-warning: #fbbf24;
+  --color-info: #60a5fa;
+
+  --color-inverse-surface: #e8eef7;
+  --color-inverse-on-surface: #131c29;
+  --color-inverse-primary: #1d4b75;
+
+  --badge-confirmed-bg: #133824;
+  --badge-confirmed-fg: #86efac;
+  --badge-pending-bg: #3b290b;
+  --badge-pending-fg: #fcd34d;
+  --badge-attended-bg: #153152;
+  --badge-attended-fg: #93c5fd;
+  --badge-cancelled-bg: #4c1418;
+  --badge-cancelled-fg: #fca5a5;
+  --badge-neutral-bg: #1f2c40;
+  --badge-neutral-fg: #cbd5e1;
+  --banner-warning-bg: #33220a;
+  --banner-warning-border: #784f12;
+  --banner-warning-fg: #fde68a;
+}
+
+@layer base {
+  html,
+  body,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2 {
+    text-wrap: balance;
+  }
+
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--color-secondary);
+    outline-offset: 2px;
+  }
+}
+
+.card-elevation {
+  box-shadow: 0 1px 3px rgba(0, 28, 61, 0.08);
+}
+
+html.dark .card-elevation {
+  box-shadow:
+    0 2px 10px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.badge-status-confirmed {
+  background-color: var(--badge-confirmed-bg);
+  color: var(--badge-confirmed-fg);
+}
+
+.badge-status-pending {
+  background-color: var(--badge-pending-bg);
+  color: var(--badge-pending-fg);
+}
+
+.badge-status-attended {
+  background-color: var(--badge-attended-bg);
+  color: var(--badge-attended-fg);
+}
+
+.badge-status-cancelled {
+  background-color: var(--badge-cancelled-bg);
+  color: var(--badge-cancelled-fg);
+}
+
+.badge-status-neutral {
+  background-color: var(--badge-neutral-bg);
+  color: var(--badge-neutral-fg);
+}
+
+.banner-warning {
+  background-color: var(--banner-warning-bg);
+  border-color: var(--banner-warning-border);
+  color: var(--banner-warning-fg);
+}
+
+.mat-icon {
+  font-family: 'Material Symbols Outlined', 'Material Icons' !important;
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+.mat-icon.icon-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.print-only {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  html,
+  html.dark {
+    color-scheme: light !important;
+    --color-background: #ffffff;
+    --color-surface: #ffffff;
+    --color-surface-container-lowest: #ffffff;
+    --color-surface-container-low: #f4f3f6;
+    --color-surface-container: #efedf1;
+    --color-on-background: #1a1c1e;
+    --color-on-surface: #1a1c1e;
+    --color-on-surface-variant: #44474e;
+    --color-primary: #000511;
+    --color-primary-container: #001e40;
+    --color-outline-variant: #c4c6cf;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-reset {
+    padding-left: 0 !important;
+    padding-top: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+}

@@ -1,0 +1,550 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Reservar cita — Paso 2: Veterinario y fecha | Clinical Veterinary Precision</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#b47858",
+            "primary-fixed-dim": "#afc8f2",
+            "on-secondary-fixed": "#001d32",
+            "secondary-fixed": "#cde5ff",
+            "primary": "#000511",
+            "outline-variant": "#c4c6cf",
+            "background": "#faf9fc",
+            "surface-container-low": "#f4f3f6",
+            "danger": "#ba1a1a",
+            "inverse-surface": "#2f3033",
+            "on-tertiary-fixed-variant": "#6a3a20",
+            "on-tertiary-fixed": "#341100",
+            "on-surface": "#1a1c1e",
+            "primary-fixed": "#d5e3ff",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e9e7eb",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf9fc",
+            "secondary-container": "#8fc9ff",
+            "tertiary-container": "#381300",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#0e0200",
+            "secondary-fixed-dim": "#95ccff",
+            "surface": "#faf9fc",
+            "on-surface-variant": "#44474e",
+            "inverse-on-surface": "#f2f0f4",
+            "on-primary-fixed-variant": "#2f476b",
+            "warning": "#b26a00",
+            "on-secondary-container": "#035584",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "success": "#2e7d32",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcb",
+            "surface-dim": "#dbd9dd",
+            "info": "#0b6bcb",
+            "surface-container-highest": "#e3e2e5",
+            "on-primary-container": "#6f87ae",
+            "surface-tint": "#485f84",
+            "on-secondary-fixed-variant": "#004a75",
+            "surface-variant": "#e3e2e5",
+            "primary-container": "#001e40",
+            "tertiary-fixed-dim": "#fdb793",
+            "on-primary-fixed": "#001b3b",
+            "secondary": "#1f6393",
+            "outline": "#74777f",
+            "surface-container": "#efedf1",
+            "on-background": "#1a1c1e",
+            "inverse-primary": "#afc8f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Inter"],
+            "headline-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "headline-md": ["Inter"],
+            "label-lg": ["Inter"],
+            "headline-xl": ["Inter"],
+            "body-sm": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-lg": ["Inter"]
+          },
+          "fontSize": {
+            "label-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "600" }],
+            "headline-sm": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "600" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "700" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "400" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- SideNavBar (Fixed 260px) -->
+<aside class="fixed left-0 top-0 bottom-0 w-[260px] bg-primary-container dark:bg-primary flex flex-col justify-between h-full px-4 py-6 z-30">
+<div>
+<!-- Header / Brand -->
+<div class="flex items-center gap-3 px-3 mb-8">
+<div aria-label="Logotipo de la clínica veterinaria" class="w-10 h-10 rounded-lg bg-secondary-container/20 flex items-center justify-center text-secondary-container shrink-0">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">medical_services</span>
+</div>
+<div class="min-w-0">
+<p class="font-headline-sm text-headline-sm text-on-primary truncate">Clínica Veterinaria</p>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim truncate">Portal del cliente</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Navegación principal" class="space-y-1.5">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-lg text-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">home</span>
+<span>Inicio</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-lg text-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">pets</span>
+<span>Mis mascotas</span>
+</a>
+<a aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-lg text-label-lg bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary transition-all duration-150" href="/reservar">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">calendar_add_on</span>
+<span>Reservar cita</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-lg text-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">event_note</span>
+<span>Mis citas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-lg text-label-lg text-on-primary dark:text-inverse-on-surface hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+<span>Pagos</span>
+</a>
+</nav>
+</div>
+<!-- Footer Info in SideNav -->
+<div class="px-3 pt-4 border-t border-on-primary/10">
+<div class="flex items-center gap-2 text-primary-fixed-dim font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span>Atención clínica certificada</span>
+</div>
+</div>
+</aside>
+<!-- TopNavBar (Fixed 64px, offset by 260px) -->
+<header class="fixed top-0 left-[260px] right-0 h-16 bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none flex justify-between items-center px-8 z-20">
+<div class="flex items-center gap-3">
+<h1 class="font-headline-md text-headline-md font-bold tracking-tight text-primary dark:text-inverse-primary">Clínica Veterinaria</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" type="button">
+<span class="material-symbols-outlined text-[20px]">account_circle</span>
+<span>Perfil</span>
+</button>
+<button class="flex items-center gap-2 px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" type="button">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>Cerrar sesión</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-[260px] pt-16 min-h-screen">
+<div class="max-w-[1200px] mx-auto px-8 py-8">
+<!-- Page Header & Stepper -->
+<div class="mb-8">
+<div class="flex items-center justify-between gap-6 mb-6">
+<div>
+<p class="font-label-sm text-label-sm text-secondary mb-1">Reserva en línea</p>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Reservar cita</h2>
+</div>
+<div class="hidden sm:flex items-center gap-2 px-3.5 py-2 rounded-lg bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">pets</span>
+<span>Paciente: <strong class="text-on-surface font-semibold">Max (Canino)</strong> · Consulta general</span>
+</div>
+</div>
+<!-- 3-Step Progress Indicator (Paso 2 activo) -->
+<nav aria-label="Progreso de reserva" class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_1px_3px_rgba(0,28,61,0.08)]">
+<ol class="grid grid-cols-3 gap-4">
+<!-- Step 1: Completed -->
+<li class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Paso 1</p>
+<p class="font-label-lg text-label-lg text-on-surface truncate">Mascota y servicio</p>
+</div>
+</li>
+<!-- Step 2: Active -->
+<li aria-current="step" class="flex items-center gap-3 relative">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-lg text-label-lg shrink-0 ring-4 ring-primary-fixed">
+                2
+              </div>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-secondary">Paso 2 · En curso</p>
+<p class="font-label-lg text-label-lg text-primary truncate">Veterinario y fecha</p>
+</div>
+</li>
+<!-- Step 3: Pending -->
+<li class="flex items-center gap-3 opacity-60">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-label-lg text-label-lg shrink-0">
+                3
+              </div>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Paso 3</p>
+<p class="font-label-lg text-label-lg text-on-surface-variant truncate">Confirmación</p>
+</div>
+</li>
+</ol>
+</nav>
+</div>
+<!-- Section 1: Veterinarian Selector (nombreCompleto only) -->
+<section aria-labelledby="vet-heading" class="mb-8">
+<div class="flex items-center justify-between mb-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface" id="vet-heading">1. Selecciona un veterinario</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Elige el profesional de preferencia para atender a tu mascota.</p>
+</div>
+</div>
+<div aria-label="Veterinarios disponibles" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4" id="vet-grid" role="radiogroup">
+<!-- Vet 1 (Selected by default) -->
+<button aria-checked="true" class="vet-card text-left bg-surface-container-lowest rounded-xl p-5 border-2 border-primary-container shadow-[0_1px_3px_rgba(0,28,61,0.08)] transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 flex items-center justify-between gap-3" data-vet="Dra. Valentina Morales" role="radio" type="button">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">stethoscope</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Dra. Valentina Morales</span>
+</div>
+<span class="vet-check material-symbols-outlined text-[20px] text-primary-container shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+</button>
+<!-- Vet 2 -->
+<button aria-checked="false" class="vet-card text-left bg-surface-container-lowest rounded-xl p-5 border border-outline-variant hover:border-secondary shadow-[0_1px_3px_rgba(0,28,61,0.08)] transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 flex items-center justify-between gap-3" data-vet="Dr. Alejandro Mendoza" role="radio" type="button">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container-low text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">stethoscope</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Dr. Alejandro Mendoza</span>
+</div>
+<span class="vet-check material-symbols-outlined text-[20px] text-outline-variant shrink-0">radio_button_unchecked</span>
+</button>
+<!-- Vet 3 -->
+<button aria-checked="false" class="vet-card text-left bg-surface-container-lowest rounded-xl p-5 border border-outline-variant hover:border-secondary shadow-[0_1px_3px_rgba(0,28,61,0.08)] transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 flex items-center justify-between gap-3" data-vet="Dra. Sofía Herrera" role="radio" type="button">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container-low text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">stethoscope</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Dra. Sofía Herrera</span>
+</div>
+<span class="vet-check material-symbols-outlined text-[20px] text-outline-variant shrink-0">radio_button_unchecked</span>
+</button>
+<!-- Vet 4 -->
+<button aria-checked="false" class="vet-card text-left bg-surface-container-lowest rounded-xl p-5 border border-outline-variant hover:border-secondary shadow-[0_1px_3px_rgba(0,28,61,0.08)] transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 flex items-center justify-between gap-3" data-vet="Dr. Mateo Ríos" role="radio" type="button">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container-low text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">stethoscope</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Dr. Mateo Ríos</span>
+</div>
+<span class="vet-check material-symbols-outlined text-[20px] text-outline-variant shrink-0">radio_button_unchecked</span>
+</button>
+</div>
+</section>
+<!-- Section 2: Date (Calendar) & Time Slots Bento Grid -->
+<section aria-labelledby="datetime-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8">
+<!-- Left Column: Calendar (5 cols) -->
+<div class="lg:col-span-5 bg-surface-container-lowest rounded-xl p-6 shadow-[0_1px_3px_rgba(0,28,61,0.08)]">
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-headline-md text-headline-md text-on-surface" id="datetime-heading">2. Fecha de la cita</h3>
+<div class="flex items-center gap-1">
+<button aria-label="Mes anterior" class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+</button>
+<span class="font-label-lg text-label-lg text-on-surface px-2">Octubre 2026</span>
+<button aria-label="Mes siguiente" class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Weekday Headers -->
+<div class="grid grid-cols-7 gap-1 text-center mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">Lu</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">Ma</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">Mi</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">Ju</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">Vi</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">Sá</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">Do</span>
+</div>
+<!-- Calendar Days Grid -->
+<div class="grid grid-cols-7 gap-1.5 text-center" id="calendar-grid">
+<!-- Empty leading days (Oct 1 is Tuesday) -->
+<div class="h-10"></div>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">1</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">2</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">3</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">4</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">5</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">6</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">7</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">8</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">9</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">10</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">11</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">12</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">13</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="14 de octubre, 2024" type="button">14</button>
+<button aria-pressed="true" class="cal-day h-10 rounded-lg font-label-lg text-label-lg bg-primary-container text-on-primary shadow-sm" data-date="15 de octubre, 2024" type="button">15</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="16 de octubre, 2024" type="button">16</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="17 de octubre, 2024" type="button">17</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="18 de octubre, 2024" type="button">18</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="19 de octubre, 2024" type="button">19</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">20</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="21 de octubre, 2024" type="button">21</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="22 de octubre, 2024" type="button">22</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="23 de octubre, 2024" type="button">23</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="24 de octubre, 2024" type="button">24</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="25 de octubre, 2024" type="button">25</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="26 de octubre, 2024" type="button">26</button>
+<button class="h-10 rounded-lg font-body-md text-body-md text-outline-variant cursor-not-allowed" disabled type="button">27</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="28 de octubre, 2024" type="button">28</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="29 de octubre, 2024" type="button">29</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="30 de octubre, 2024" type="button">30</button>
+<button class="cal-day h-10 rounded-lg font-body-md text-body-md text-on-surface hover:bg-surface-container transition-colors" data-date="31 de octubre, 2024" type="button">31</button>
+</div>
+</div>
+<!-- Right Column: Time Slot Grid (7 cols) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-6 shadow-[0_1px_3px_rgba(0,28,61,0.08)] flex flex-col justify-between">
+<div>
+<div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">3. Franja horaria</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" id="selected-date-label">Horarios para el <strong class="text-on-surface font-semibold">viernes 2 de octubre de 2026</strong></p>
+</div>
+<div class="flex items-center gap-3 font-body-sm text-body-sm text-on-surface-variant">
+<span class="inline-flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+                  Seleccionado
+                </span>
+<span class="inline-flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-surface-container-high border border-outline-variant"></span>
+                  Ocupado
+                </span>
+</div>
+</div>
+<!-- Time Slots Grid (horaInicio - horaFin) -->
+<div aria-label="Franjas horarias disponibles" class="grid grid-cols-2 sm:grid-cols-3 gap-3" id="slots-grid" role="radiogroup">
+<!-- Available Slot -->
+<button aria-checked="false" class="slot-btn h-12 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest hover:border-secondary hover:bg-surface-container-low text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" data-slot="08:00 - 08:30" role="radio" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">schedule</span>
+<span>08:00 - 08:30</span>
+</button>
+<!-- Occupied Slot (disponible: false) -->
+<button aria-disabled="true" class="h-12 px-3 rounded-lg border border-outline-variant bg-surface-container-low text-on-surface-variant cursor-not-allowed flex items-center justify-between gap-2 opacity-75" disabled type="button">
+<span class="font-body-md line-through whitespace-nowrap text-body-sm">08:30 - 09:00</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">block</span>
+                  Ocupado
+                </span>
+</button>
+<!-- Available Slot (Selected by default) -->
+<button aria-checked="true" class="slot-btn h-12 px-3 rounded-lg border-2 border-primary-container bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" data-slot="09:00 - 09:30" role="radio" type="button">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+<span>09:00 - 09:30</span>
+</button>
+<!-- Available Slot -->
+<button aria-checked="false" class="slot-btn h-12 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest hover:border-secondary hover:bg-surface-container-low text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" data-slot="09:30 - 10:00" role="radio" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">schedule</span>
+<span>09:30 - 10:00</span>
+</button>
+<!-- Occupied Slot -->
+<button aria-disabled="true" class="h-12 px-3 rounded-lg border border-outline-variant bg-surface-container-low text-on-surface-variant cursor-not-allowed flex items-center justify-between gap-2 opacity-75" disabled type="button">
+<span class="font-body-md line-through whitespace-nowrap text-body-sm">10:00 - 10:30</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">block</span>
+                  Ocupado
+                </span>
+</button>
+<!-- Available Slot -->
+<button aria-checked="false" class="slot-btn h-12 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest hover:border-secondary hover:bg-surface-container-low text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" data-slot="10:30 - 11:00" role="radio" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">schedule</span>
+<span>10:30 - 11:00</span>
+</button>
+<!-- Available Slot -->
+<button aria-checked="false" class="slot-btn h-12 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest hover:border-secondary hover:bg-surface-container-low text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" data-slot="11:00 - 11:30" role="radio" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">schedule</span>
+<span>11:00 - 11:30</span>
+</button>
+<!-- Occupied Slot -->
+<button aria-disabled="true" class="h-12 px-3 rounded-lg border border-outline-variant bg-surface-container-low text-on-surface-variant cursor-not-allowed flex items-center justify-between gap-2 opacity-75" disabled type="button">
+<span class="font-body-md line-through whitespace-nowrap text-body-sm">11:30 - 12:00</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">block</span>
+                  Ocupado
+                </span>
+</button>
+<!-- Available Slot -->
+<button aria-checked="false" class="slot-btn h-12 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest hover:border-secondary hover:bg-surface-container-low text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" data-slot="14:00 - 14:30" role="radio" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">schedule</span>
+<span>14:00 - 14:30</span>
+</button>
+<!-- Available Slot -->
+<button aria-checked="false" class="slot-btn h-12 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest hover:border-secondary hover:bg-surface-container-low text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" data-slot="14:30 - 15:00" role="radio" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">schedule</span>
+<span>14:30 - 15:00</span>
+</button>
+<!-- Occupied Slot -->
+<button aria-disabled="true" class="h-12 px-3 rounded-lg border border-outline-variant bg-surface-container-low text-on-surface-variant cursor-not-allowed flex items-center justify-between gap-2 opacity-75" disabled type="button">
+<span class="font-body-md line-through whitespace-nowrap text-body-sm">15:00 - 15:30</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">block</span>
+                  Ocupado
+                </span>
+</button>
+<!-- Available Slot -->
+<button aria-checked="false" class="slot-btn h-12 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest hover:border-secondary hover:bg-surface-container-low text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" data-slot="15:30 - 16:00" role="radio" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">schedule</span>
+<span>15:30 - 16:00</span>
+</button>
+</div>
+</div>
+<!-- Selection Summary Bar -->
+<div class="mt-6 pt-4 border-t border-outline-variant/60 flex items-center justify-between gap-4">
+<div class="flex items-center gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary">event_available</span>
+<span>Selección actual: <strong class="text-on-surface font-semibold" id="summary-text">Viernes 2 de octubre de 2026 · 10:30 - 11:00</strong></span>
+</div>
+</div>
+</div>
+</section>
+<!-- Action Footer: Volver & Continuar -->
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant">
+<button class="h-10 px-6 rounded-lg border border-outline bg-transparent text-primary font-label-lg text-label-lg hover:bg-surface-container transition-all duration-150 flex items-center gap-2 focus:outline-none focus:ring-2 focus:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Volver</span>
+</button>
+<button class="h-10 px-6 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all duration-150 flex items-center gap-2 shadow-sm focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2" type="button">
+<span>Continuar</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</main>
+<script>
+    (function () {
+      let selectedVet = 'Dra. Valentina Morales';
+      let selectedDate = '15 de octubre, 2024';
+      let selectedSlot = '09:00 - 09:30';
+
+      const summaryEl = document.getElementById('summary-text');
+      const dateLabelEl = document.getElementById('selected-date-label');
+
+      function updateSummary() {
+        summaryEl.textContent = `${selectedVet} · ${selectedDate} · ${selectedSlot}`;
+      }
+
+      // Veterinarian selection
+      document.querySelectorAll('.vet-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          document.querySelectorAll('.vet-card').forEach((c) => {
+            c.setAttribute('aria-checked', 'false');
+            c.classList.remove('border-2', 'border-primary-container');
+            c.classList.add('border', 'border-outline-variant');
+            const icon = c.querySelector('.vet-check');
+            icon.textContent = 'radio_button_unchecked';
+            icon.style.fontVariationSettings = "'FILL' 0";
+            icon.classList.remove('text-primary-container');
+            icon.classList.add('text-outline-variant');
+          });
+
+          card.setAttribute('aria-checked', 'true');
+          card.classList.remove('border', 'border-outline-variant');
+          card.classList.add('border-2', 'border-primary-container');
+          const activeIcon = card.querySelector('.vet-check');
+          activeIcon.textContent = 'check_circle';
+          activeIcon.style.fontVariationSettings = "'FILL' 1";
+          activeIcon.classList.remove('text-outline-variant');
+          activeIcon.classList.add('text-primary-container');
+
+          selectedVet = card.dataset.vet;
+          updateSummary();
+        });
+      });
+
+      // Calendar day selection
+      document.querySelectorAll('.cal-day').forEach((day) => {
+        day.addEventListener('click', () => {
+          document.querySelectorAll('.cal-day').forEach((d) => {
+            d.removeAttribute('aria-pressed');
+            d.classList.remove('bg-primary-container', 'text-on-primary', 'font-label-lg', 'text-label-lg', 'shadow-sm');
+            d.classList.add('text-on-surface', 'font-body-md', 'text-body-md', 'hover:bg-surface-container');
+          });
+
+          day.setAttribute('aria-pressed', 'true');
+          day.classList.remove('text-on-surface', 'font-body-md', 'text-body-md', 'hover:bg-surface-container');
+          day.classList.add('bg-primary-container', 'text-on-primary', 'font-label-lg', 'text-label-lg', 'shadow-sm');
+
+          selectedDate = day.dataset.date;
+          dateLabelEl.innerHTML = `Horarios para el <strong class="text-on-surface font-semibold">${selectedDate}</strong>`;
+          updateSummary();
+        });
+      });
+
+      // Time slot selection
+      document.querySelectorAll('.slot-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.slot-btn').forEach((b) => {
+            b.setAttribute('aria-checked', 'false');
+            b.classList.remove('border-2', 'border-primary-container', 'bg-primary-container', 'text-on-primary');
+            b.classList.add('border', 'border-outline-variant', 'bg-surface-container-lowest', 'text-on-surface');
+            const icon = b.querySelector('.material-symbols-outlined');
+            icon.textContent = 'schedule';
+            icon.style.fontVariationSettings = "'FILL' 0";
+            icon.classList.add('text-secondary');
+          });
+
+          btn.setAttribute('aria-checked', 'true');
+          btn.classList.remove('border', 'border-outline-variant', 'bg-surface-container-lowest', 'text-on-surface');
+          btn.classList.add('border-2', 'border-primary-container', 'bg-primary-container', 'text-on-primary');
+          const activeIcon = btn.querySelector('.material-symbols-outlined');
+          activeIcon.textContent = 'check_circle';
+          activeIcon.style.fontVariationSettings = "'FILL' 1";
+          activeIcon.classList.remove('text-secondary');
+
+          selectedSlot = btn.dataset.slot;
+          updateSummary();
+        });
+      });
+    })();
+  </script>
+</body></html>

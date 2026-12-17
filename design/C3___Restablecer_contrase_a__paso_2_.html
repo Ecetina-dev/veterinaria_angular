@@ -1,0 +1,209 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Restablecer contraseña — Clínica Veterinaria</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed": "#001b3b",
+            "tertiary-container": "#381300",
+            "on-primary-fixed-variant": "#2f476b",
+            "surface": "#faf9fc",
+            "error-container": "#ffdad6",
+            "on-tertiary": "#ffffff",
+            "on-secondary-container": "#035584",
+            "info": "#0b6bcb",
+            "secondary-container": "#8fc9ff",
+            "primary": "#000511",
+            "primary-fixed": "#d5e3ff",
+            "surface-container": "#efedf1",
+            "background": "#faf9fc",
+            "on-secondary": "#ffffff",
+            "success": "#2e7d32",
+            "surface-bright": "#faf9fc",
+            "on-error-container": "#93000a",
+            "surface-container-highest": "#e3e2e5",
+            "on-secondary-fixed-variant": "#004a75",
+            "secondary-fixed": "#cde5ff",
+            "surface-container-low": "#f4f3f6",
+            "on-tertiary-fixed": "#341100",
+            "surface-variant": "#e3e2e5",
+            "surface-dim": "#dbd9dd",
+            "on-surface-variant": "#44474e",
+            "on-primary-container": "#6f87ae",
+            "danger": "#ba1a1a",
+            "secondary": "#1f6393",
+            "primary-fixed-dim": "#afc8f2",
+            "on-tertiary-container": "#b47858",
+            "inverse-primary": "#afc8f2",
+            "tertiary": "#0e0200",
+            "on-primary": "#ffffff",
+            "warning": "#b26a00",
+            "surface-container-high": "#e9e7eb",
+            "tertiary-fixed": "#ffdbcb",
+            "surface-tint": "#485f84",
+            "inverse-on-surface": "#f2f0f4",
+            "secondary-fixed-dim": "#95ccff",
+            "tertiary-fixed-dim": "#fdb793",
+            "on-background": "#1a1c1e",
+            "inverse-surface": "#2f3033",
+            "on-error": "#ffffff",
+            "on-surface": "#1a1c1e",
+            "outline": "#74777f",
+            "primary-container": "#001e40",
+            "error": "#ba1a1a",
+            "on-tertiary-fixed-variant": "#6a3a20",
+            "surface-container-lowest": "#ffffff",
+            "outline-variant": "#c4c6cf",
+            "on-secondary-fixed": "#001d32"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2rem",
+            "gutter": "1rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "sans": ["Inter", "sans-serif"],
+            "label-lg": ["Inter", "sans-serif"],
+            "label-sm": ["Inter", "sans-serif"],
+            "headline-md": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-lg": ["Inter", "sans-serif"],
+            "headline-xl": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "headline-sm": ["Inter", "sans-serif"],
+            "body-sm": ["Inter", "sans-serif"]
+          },
+          "fontSize": {
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "600" }],
+            "label-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "600" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "600" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "700" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "headline-sm": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface dark:bg-inverse-surface text-on-surface dark:text-inverse-on-surface min-h-screen flex flex-col justify-between antialiased selection:bg-secondary-container selection:text-on-secondary-container font-sans">
+<main class="flex-1 flex flex-col items-center justify-center px-8 py-12">
+<!-- Encabezado superior centrado -->
+<header class="flex flex-col items-center text-center mb-8">
+<div class="w-12 h-12 rounded-lg bg-primary-container flex items-center justify-center mb-4 shadow-sm">
+<span class="material-symbols-outlined text-on-primary text-2xl" style="font-variation-settings: &#39;FILL&#39; 1;">pets</span>
+</div>
+<h1 class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-tight">Clínica Veterinaria</h1>
+<p class="text-body-md font-body-md text-on-surface-variant dark:text-surface-variant mt-1">
+        Portal del cliente
+      </p>
+</header>
+<!-- Tarjeta principal -->
+<section class="w-full max-w-[460px] bg-surface-container-lowest dark:bg-surface-container-high rounded-xl p-8 shadow-[0_1px_3px_rgba(0,28,61,0.08)] border border-outline-variant/40 dark:border-outline/30">
+<!-- Cabecera de la tarjeta -->
+<div class="flex items-center justify-between gap-3 mb-2">
+<h2 class="text-headline-lg font-headline-lg text-on-surface dark:text-inverse-on-surface">
+          Restablecer contraseña
+        </h2>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded text-label-sm font-label-sm bg-secondary-fixed text-on-secondary-fixed-variant shrink-0">
+          Paso 2
+        </span>
+</div>
+<!-- Subtítulo descriptivo -->
+<p class="text-body-md font-body-md text-on-surface-variant dark:text-surface-variant mb-6">
+        Ingresa tu nueva contraseña para recuperar el acceso a tu cuenta.
+      </p>
+<!-- Formulario -->
+<form action="#" class="space-y-5" method="POST" onsubmit="event.preventDefault();">
+<!-- Campo Nueva contraseña -->
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface dark:text-inverse-on-surface mb-1.5" for="new-password">
+            Nueva contraseña
+          </label>
+<div class="relative">
+<input class="w-full h-10 pl-3 pr-10 rounded-lg border border-outline bg-surface-container-lowest dark:bg-inverse-surface text-body-md font-body-md text-on-surface dark:text-inverse-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all duration-150" id="new-password" minlength="8" name="new-password" placeholder="Mínimo 8 caracteres" required type="password">
+<button aria-label="Mostrar u ocultar nueva contraseña" class="absolute inset-y-0 right-0 flex items-center pr-3 text-on-surface-variant hover:text-on-surface dark:text-surface-variant dark:hover:text-inverse-on-surface transition-colors" onclick="togglePassword(&#39;new-password&#39;, &#39;eye-new&#39;)" type="button">
+<span class="material-symbols-outlined text-xl" id="eye-new">visibility</span>
+</button>
+</div>
+</div>
+<!-- Campo Confirmar nueva contraseña -->
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface dark:text-inverse-on-surface mb-1.5" for="confirm-password">
+            Confirmar nueva contraseña
+          </label>
+<div class="relative">
+<input class="w-full h-10 pl-3 pr-10 rounded-lg border border-outline bg-surface-container-lowest dark:bg-inverse-surface text-body-md font-body-md text-on-surface dark:text-inverse-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all duration-150" id="confirm-password" minlength="8" name="confirm-password" placeholder="Repite tu nueva contraseña" required type="password">
+<button aria-label="Mostrar u ocultar confirmación de contraseña" class="absolute inset-y-0 right-0 flex items-center pr-3 text-on-surface-variant hover:text-on-surface dark:text-surface-variant dark:hover:text-inverse-on-surface transition-colors" onclick="togglePassword(&#39;confirm-password&#39;, &#39;eye-confirm&#39;)" type="button">
+<span class="material-symbols-outlined text-xl" id="eye-confirm">visibility</span>
+</button>
+</div>
+</div>
+<!-- Botón primario ancho completo -->
+<button class="w-full h-10 rounded-lg bg-primary-container hover:bg-primary text-on-primary text-label-lg font-label-lg flex items-center justify-center transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-primary-container focus:ring-offset-2" type="submit">
+          Guardar nueva contraseña
+        </button>
+</form>
+<!-- Aviso informativo sutil -->
+<p class="text-body-sm font-body-sm text-on-surface-variant dark:text-surface-variant text-center mt-4">
+        Si el enlace no es válido o ya venció, solicita uno nuevo.
+      </p>
+<!-- Separador horizontal sutil -->
+<hr class="border-t border-outline-variant dark:border-outline my-6">
+<!-- Enlace centrado -->
+<div class="text-center">
+<a class="inline-flex items-center gap-1.5 text-label-lg font-label-lg text-secondary hover:text-on-secondary-fixed-variant dark:text-inverse-primary transition-colors duration-150" href="/auth/login">
+          ← Volver a iniciar sesión
+        </a>
+</div>
+</section>
+</main>
+<!-- Pie de página discreto -->
+<footer class="py-6 px-8 text-center">
+<p class="text-body-sm font-body-sm text-on-surface-variant dark:text-surface-variant">© 2026 Clínica Veterinaria. Todos los derechos reservados.</p>
+</footer>
+<script>
+    function togglePassword(inputId, iconId) {
+      const input = document.getElementById(inputId);
+      const icon = document.getElementById(iconId);
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+  </script>
+</body></html>

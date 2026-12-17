@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Veterinaria · Portal del Cliente",
+  "description": "Portal clínico veterinario para tutores de mascotas: expediente médico, citas, vacunas, pagos y comprobantes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

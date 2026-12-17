@@ -1,0 +1,458 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Ficha de la mascota · Luna — Clinical Veterinary Precision</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#b47858",
+            "primary-fixed-dim": "#afc8f2",
+            "on-secondary-fixed": "#001d32",
+            "secondary-fixed": "#cde5ff",
+            "primary": "#000511",
+            "outline-variant": "#c4c6cf",
+            "background": "#faf9fc",
+            "surface-container-low": "#f4f3f6",
+            "danger": "#ba1a1a",
+            "inverse-surface": "#2f3033",
+            "on-tertiary-fixed-variant": "#6a3a20",
+            "on-tertiary-fixed": "#341100",
+            "on-surface": "#1a1c1e",
+            "primary-fixed": "#d5e3ff",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e9e7eb",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf9fc",
+            "secondary-container": "#8fc9ff",
+            "tertiary-container": "#381300",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#0e0200",
+            "secondary-fixed-dim": "#95ccff",
+            "surface": "#faf9fc",
+            "on-surface-variant": "#44474e",
+            "inverse-on-surface": "#f2f0f4",
+            "on-primary-fixed-variant": "#2f476b",
+            "warning": "#b26a00",
+            "on-secondary-container": "#035584",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "success": "#2e7d32",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdbcb",
+            "surface-dim": "#dbd9dd",
+            "info": "#0b6bcb",
+            "surface-container-highest": "#e3e2e5",
+            "on-primary-container": "#6f87ae",
+            "surface-tint": "#485f84",
+            "on-secondary-fixed-variant": "#004a75",
+            "surface-variant": "#e3e2e5",
+            "primary-container": "#001e40",
+            "tertiary-fixed-dim": "#fdb793",
+            "on-primary-fixed": "#001b3b",
+            "secondary": "#1f6393",
+            "outline": "#74777f",
+            "surface-container": "#efedf1",
+            "on-background": "#1a1c1e",
+            "inverse-primary": "#afc8f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Inter", "sans-serif"],
+            "headline-sm": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "headline-md": ["Inter", "sans-serif"],
+            "label-lg": ["Inter", "sans-serif"],
+            "headline-xl": ["Inter", "sans-serif"],
+            "body-sm": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-lg": ["Inter", "sans-serif"]
+          },
+          "fontSize": {
+            "label-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "600" }],
+            "headline-sm": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "600" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "700" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "400" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Fixed Left SideNavBar (260px) -->
+<aside class="fixed left-0 top-0 bottom-0 w-[260px] bg-primary-container dark:bg-primary flex flex-col justify-between h-full px-4 py-6 z-30">
+<div>
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2 mb-8">
+<div class="w-10 h-10 rounded-lg bg-secondary-container flex items-center justify-center shrink-0">
+<svg class="w-6 h-6 text-on-secondary-container" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"></path></svg>
+</div>
+<div class="min-w-0">
+<p class="text-headline-sm font-headline-sm text-on-primary truncate">Clínica Veterinaria</p>
+<p class="text-body-sm font-body-sm text-on-primary-container truncate">Portal del cliente</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Navegación principal" class="space-y-1.5">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-primary hover:bg-surface-container hover:text-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">home</span>
+<span class="text-label-lg font-label-lg">Inicio</span>
+</a>
+<a aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">pets</span>
+<span class="text-label-lg font-label-lg">Mis mascotas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-primary hover:bg-surface-container hover:text-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">calendar_add_on</span>
+<span class="text-label-lg font-label-lg">Reservar cita</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-primary hover:bg-surface-container hover:text-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">event_note</span>
+<span class="text-label-lg font-label-lg">Mis citas</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-primary hover:bg-surface-container hover:text-on-surface transition-all duration-150" href="#">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+<span class="text-label-lg font-label-lg">Pagos</span>
+</a>
+</nav>
+</div>
+<!-- Clinic Support Footer -->
+<div class="px-3 py-3 rounded-lg bg-primary/40 text-on-primary-container">
+<p class="text-label-sm font-label-sm text-on-primary mb-0.5">Urgencias 24 h</p>
+<p class="text-body-sm font-body-sm text-primary-fixed-dim">+52 55 4120 8900</p>
+</div>
+</aside>
+<!-- Main Wrapper -->
+<div class="pl-[260px] min-h-screen flex flex-col">
+<!-- TopNavBar (64px) -->
+<header class="sticky top-0 z-20 bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none w-full px-8 h-16 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<a class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-primary transition-colors duration-150 text-label-lg font-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+<span>Mis mascotas</span>
+</a>
+<span class="text-outline-variant">/</span>
+<span class="text-headline-md font-headline-md text-primary dark:text-inverse-primary tracking-tight">Ficha de la mascota</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all duration-150 text-label-lg font-label-lg" type="button">
+<div class="w-7 h-7 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center text-label-sm font-label-sm shrink-0">C</div>
+<span>Perfil</span>
+</button>
+<button class="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all duration-150 text-label-lg font-label-lg" type="button">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>Cerrar sesión</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area (max-width 1200px, 32px lateral margins) -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-8 py-8 space-y-8">
+<!-- Cabecera de ficha -->
+<section class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_1px_3px_rgba(0,28,61,0.08)]">
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+<!-- Pet Identity -->
+<div class="flex items-center gap-5">
+<div class="relative shrink-0">
+<div class="w-20 h-20 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center text-headline-xl font-headline-xl">L</div>
+<span class="absolute -bottom-1.5 -right-1.5 w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center text-label-sm font-label-sm shadow-sm">L</span>
+</div>
+<div class="space-y-2">
+<div class="flex items-center gap-3 flex-wrap">
+<h1 class="text-headline-xl font-headline-xl text-primary tracking-tight">Luna</h1>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm">Paciente activo</span>
+</div>
+<!-- Pet Metadata -->
+<div class="flex flex-wrap items-center gap-x-5 gap-y-1.5 text-body-md font-body-md text-on-surface-variant">
+<span class="inline-flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">pets</span>
+<span>Canino · Golden Retriever</span>
+</span>
+<span class="inline-flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">cake</span>
+<span>4 años</span>
+</span>
+<span class="inline-flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">monitor_weight</span>
+<span>26.5 kg</span>
+</span>
+<span class="inline-flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">female</span>
+<span>Hembra</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-wrap items-center gap-3">
+<button class="h-10 px-4 rounded-lg bg-primary-container text-on-primary hover:bg-primary transition-all duration-150 inline-flex items-center gap-2 text-label-lg font-label-lg" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+<span>Descargar expediente en PDF</span>
+</button>
+<button class="h-10 px-4 rounded-lg border border-outline text-primary hover:bg-surface-container transition-all duration-150 inline-flex items-center gap-2 text-label-lg font-label-lg" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+<span>Editar</span>
+</button>
+<button class="h-10 px-4 rounded-lg bg-danger text-on-error hover:opacity-90 transition-all duration-150 inline-flex items-center gap-2 text-label-lg font-label-lg" type="button">
+<span class="material-symbols-outlined text-[18px]">person_remove</span>
+<span>Dar de baja</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Tabs Navigation -->
+<section class="space-y-6">
+<div class="border-b border-outline-variant">
+<nav aria-label="Secciones del expediente" class="flex gap-8" role="tablist">
+<button aria-selected="true" class="tab-btn pb-3 border-b-2 border-primary-container text-primary text-label-lg font-label-lg transition-all duration-150" data-tab="historial" role="tab" type="button">
+              Historial clínico
+            </button>
+<button aria-selected="false" class="tab-btn pb-3 border-b-2 border-transparent text-on-surface-variant hover:text-primary text-label-lg font-label-lg transition-all duration-150" data-tab="vacunas" role="tab" type="button">
+              Vacunas
+            </button>
+<button aria-selected="false" class="tab-btn pb-3 border-b-2 border-transparent text-on-surface-variant hover:text-primary text-label-lg font-label-lg transition-all duration-150" data-tab="desparasitaciones" role="tab" type="button">
+              Desparasitaciones
+            </button>
+<button aria-selected="false" class="tab-btn pb-3 border-b-2 border-transparent text-on-surface-variant hover:text-primary text-label-lg font-label-lg transition-all duration-150" data-tab="proximas" role="tab" type="button">
+              Próximas dosis
+            </button>
+</nav>
+</div>
+<!-- Tab Panel: Historial clínico (Timeline) -->
+<div class="tab-panel" id="panel-historial">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-headline-md font-headline-md text-primary">Línea de tiempo de consultas</h2>
+<span class="text-body-sm font-body-sm text-on-surface-variant">3 consultas registradas</span>
+</div>
+<div class="relative pl-8 space-y-6 before:content-[&#39;&#39;] before:absolute before:left-3 before:top-2 before:bottom-2 before:w-0.5 before:bg-outline-variant">
+<!-- Consulta 1 (Most recent) -->
+<article class="relative bg-surface-container-lowest rounded-xl p-6 shadow-[0_1px_3px_rgba(0,28,61,0.08)]">
+<span class="absolute -left-8 top-6 w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center ring-4 ring-background">
+<span class="material-symbols-outlined text-[14px]">stethoscope</span>
+</span>
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 pb-4 border-b border-outline-variant/60">
+<div>
+<p class="text-headline-sm font-headline-sm text-primary">Viernes 2 de octubre de 2026 a las 10:30</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-0.5">Atendida por <span class="text-on-surface font-medium">Dra. Sofía Mendoza</span></p>
+</div>
+<span class="inline-flex items-center self-start px-2.5 py-1 rounded bg-primary-fixed text-on-primary-fixed text-label-sm font-label-sm">Consulta general</span>
+</div>
+<!-- Signos vitales -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 my-4 p-4 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">device_thermostat</span>
+<div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Temperatura</p>
+<p class="text-label-lg font-label-lg text-on-surface">38.5 °C</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">favorite</span>
+<div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Frecuencia cardíaca</p>
+<p class="text-label-lg font-label-lg text-on-surface">90 lpm</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">monitor_weight</span>
+<div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Peso registrado</p>
+<p class="text-label-lg font-label-lg text-on-surface">26.5 kg</p>
+</div>
+</div>
+</div>
+<!-- Clinical Details -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
+<div>
+<h3 class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wide mb-1">Padecimientos</h3>
+<p class="text-body-md font-body-md text-on-surface">Prurito leve en pabellón auricular derecho y sacudidas ocasionales de cabeza desde hace 48 horas.</p>
+</div>
+<div>
+<h3 class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wide mb-1">Diagnóstico</h3>
+<p class="text-body-md font-body-md text-on-surface">Otitis externa leve unilateral sin perforación timpánica.</p>
+</div>
+<div>
+<h3 class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wide mb-1">Tratamiento</h3>
+<p class="text-body-md font-body-md text-on-surface">Limpieza ótica cada 24 h y aplicación de gotas óticas combinadas (4 gotas cada 12 h durante 7 días).</p>
+</div>
+</div>
+</article>
+<!-- Consulta 2 (Omitting null frecuenciaCardiaca) -->
+<article class="relative bg-surface-container-lowest rounded-xl p-6 shadow-[0_1px_3px_rgba(0,28,61,0.08)]">
+<span class="absolute -left-8 top-6 w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center ring-4 ring-background">
+<span class="material-symbols-outlined text-[14px]">stethoscope</span>
+</span>
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 pb-4 border-b border-outline-variant/60">
+<div>
+<p class="text-headline-sm font-headline-sm text-primary">Jueves 14 de mayo de 2026 a las 16:15</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-0.5">Atendida por <span class="text-on-surface font-medium">Dr. Alejandro Ruiz</span></p>
+</div>
+<span class="inline-flex items-center self-start px-2.5 py-1 rounded bg-primary-fixed text-on-primary-fixed text-label-sm font-label-sm">Control preventivo</span>
+</div>
+<!-- Signos vitales (frecuenciaCardiaca is null, omitted) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-4 p-4 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">device_thermostat</span>
+<div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Temperatura</p>
+<p class="text-label-lg font-label-lg text-on-surface">38.3 °C</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">monitor_weight</span>
+<div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Peso registrado</p>
+<p class="text-label-lg font-label-lg text-on-surface">26.1 kg</p>
+</div>
+</div>
+</div>
+<!-- Clinical Details -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
+<div>
+<h3 class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wide mb-1">Padecimientos</h3>
+<p class="text-body-md font-body-md text-on-surface">Sin signos clínicos de alarma. Revisión semestral de rutina.</p>
+</div>
+<div>
+<h3 class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wide mb-1">Diagnóstico</h3>
+<p class="text-body-md font-body-md text-on-surface">Estado general saludable. Condición corporal 5/9.</p>
+</div>
+<div>
+<h3 class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wide mb-1">Tratamiento</h3>
+<p class="text-body-md font-body-md text-on-surface">Mantener dieta habitual y pauta de ejercicio diario.</p>
+</div>
+</div>
+</article>
+<!-- Consulta 3 -->
+<article class="relative bg-surface-container-lowest rounded-xl p-6 shadow-[0_1px_3px_rgba(0,28,61,0.08)]">
+<span class="absolute -left-8 top-6 w-6 h-6 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center ring-4 ring-background">
+<span class="material-symbols-outlined text-[14px]">stethoscope</span>
+</span>
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 pb-4 border-b border-outline-variant/60">
+<div>
+<p class="text-headline-sm font-headline-sm text-primary">Lunes 10 de noviembre de 2025 a las 11:00</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-0.5">Atendida por <span class="text-on-surface font-medium">Dra. Sofía Mendoza</span></p>
+</div>
+<span class="inline-flex items-center self-start px-2.5 py-1 rounded bg-primary-fixed text-on-primary-fixed text-label-sm font-label-sm">Consulta digestiva</span>
+</div>
+<!-- Signos vitales -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 my-4 p-4 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">device_thermostat</span>
+<div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Temperatura</p>
+<p class="text-label-lg font-label-lg text-on-surface">38.7 °C</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">favorite</span>
+<div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Frecuencia cardíaca</p>
+<p class="text-label-lg font-label-lg text-on-surface">96 lpm</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">monitor_weight</span>
+<div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Peso registrado</p>
+<p class="text-label-lg font-label-lg text-on-surface">25.8 kg</p>
+</div>
+</div>
+</div>
+<!-- Clinical Details -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
+<div>
+<h3 class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wide mb-1">Padecimientos</h3>
+<p class="text-body-md font-body-md text-on-surface">Dos episodios de vómito agudo tras ingesta de alimento no habitual.</p>
+</div>
+<div>
+<h3 class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wide mb-1">Diagnóstico</h3>
+<p class="text-body-md font-body-md text-on-surface">Gastroenteritis aguda leve sin signos de deshidratación.</p>
+</div>
+<div>
+<h3 class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wide mb-1">Tratamiento</h3>
+<p class="text-body-md font-body-md text-on-surface">Dieta blanda fraccionada durante 3 días y protector gástrico oral cada 24 h.</p>
+</div>
+</div>
+</article>
+</div>
+</div>
+<!-- Secondary Tab Panels (Hidden by default) -->
+<div class="tab-panel hidden bg-surface-container-lowest rounded-xl p-6 shadow-[0_1px_3px_rgba(0,28,61,0.08)]" id="panel-vacunas">
+<h2 class="text-headline-md font-headline-md text-primary mb-2">Registro de vacunas</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">Todas las vacunas obligatorias y opcionales aplicadas a Luna se encuentran al día.</p>
+</div>
+<div class="tab-panel hidden bg-surface-container-lowest rounded-xl p-6 shadow-[0_1px_3px_rgba(0,28,61,0.08)]" id="panel-desparasitaciones">
+<h2 class="text-headline-md font-headline-md text-primary mb-2">Historial de desparasitaciones</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">Control interno y externo actualizado según protocolo trimestral.</p>
+</div>
+<div class="tab-panel hidden bg-surface-container-lowest rounded-xl p-6 shadow-[0_1px_3px_rgba(0,28,61,0.08)]" id="panel-proximas">
+<h2 class="text-headline-md font-headline-md text-primary mb-2">Próximas dosis programadas</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">La próxima dosis de refuerzo está programada para noviembre de 2026.</p>
+</div>
+</section>
+</main>
+</div>
+<script>
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+
+    tabButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-tab');
+
+        tabButtons.forEach((b) => {
+          b.setAttribute('aria-selected', 'false');
+          b.classList.remove('border-primary-container', 'text-primary');
+          b.classList.add('border-transparent', 'text-on-surface-variant');
+        });
+
+        btn.setAttribute('aria-selected', 'true');
+        btn.classList.remove('border-transparent', 'text-on-surface-variant');
+        btn.classList.add('border-primary-container', 'text-primary');
+
+        tabPanels.forEach((panel) => {
+          if (panel.id === `panel-${target}`) {
+            panel.classList.remove('hidden');
+          } else {
+            panel.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body></html>
