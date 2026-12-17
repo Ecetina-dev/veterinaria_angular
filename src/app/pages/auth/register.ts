@@ -31,13 +31,20 @@ import {
     <div
       class="relative bg-background text-on-background text-sm min-h-screen flex flex-col justify-between antialiased transition-colors duration-150"
     >
-      <div class="w-full max-w-[560px] mx-auto px-4 sm:px-0 pt-4 flex justify-end">
+      <div class="w-full max-w-[560px] mx-auto px-4 sm:px-0 pt-4 flex items-center justify-between gap-3">
+        <a
+          routerLink="/"
+          class="h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container hover:text-on-surface text-xs font-semibold inline-flex items-center gap-1.5 transition-colors whitespace-nowrap"
+        >
+          <mat-icon class="text-[18px]" aria-hidden="true">arrow_back</mat-icon>
+          <span>Volver al inicio</span>
+        </a>
         <button
           type="button"
           (click)="store.toggleTheme()"
           [attr.aria-pressed]="store.isDarkMode()"
           [attr.aria-label]="store.isDarkMode() ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'"
-          class="h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container hover:text-on-surface text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
+          class="h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container hover:text-on-surface text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer whitespace-nowrap"
         >
           <mat-icon class="text-[18px]">
             {{ store.isDarkMode() ? 'light_mode' : 'dark_mode' }}

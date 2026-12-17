@@ -1,0 +1,506 @@
+<!DOCTYPE html><html class="h-full" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Clínica Veterinaria Plenumsoft - Cuidado y Salud Animal en Mérida</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary": "#001e42",
+            "surface-container-highest": "#e0e3e8",
+            "inverse-primary": "#a7c8ff",
+            "surface-container-high": "#e5e8ee",
+            "surface": "#f7f9ff",
+            "error": "#ba1a1a",
+            "surface-container-low": "#f1f4f9",
+            "surface-container-lowest": "#ffffff",
+            "secondary-container": "#90c9ff",
+            "tertiary-fixed": "#d6e3ff",
+            "tertiary-fixed-dim": "#a8c8ff",
+            "on-secondary-fixed-variant": "#004a75",
+            "surface-tint": "#3a5f94",
+            "surface-container": "#ebeef3",
+            "on-error-container": "#93000a",
+            "on-background": "#181c20",
+            "secondary": "#206393",
+            "primary-container": "#003366",
+            "on-surface-variant": "#43474f",
+            "background": "#f7f9ff",
+            "on-surface": "#181c20",
+            "tertiary-container": "#003367",
+            "on-primary-container": "#799dd6",
+            "on-tertiary-container": "#569cff",
+            "on-tertiary-fixed": "#001b3d",
+            "on-secondary-container": "#035584",
+            "error-container": "#ffdad6",
+            "on-primary-fixed": "#001b3c",
+            "on-secondary": "#ffffff",
+            "surface-variant": "#e0e3e8",
+            "on-primary-fixed-variant": "#1f477b",
+            "outline": "#737780",
+            "primary-fixed-dim": "#a7c8ff",
+            "inverse-surface": "#2d3135",
+            "surface-bright": "#f7f9ff",
+            "primary": "#001e40",
+            "secondary-fixed": "#cee5ff",
+            "on-primary": "#ffffff",
+            "surface-dim": "#d7dadf",
+            "on-tertiary": "#ffffff",
+            "on-error": "#ffffff",
+            "primary-fixed": "#d5e3ff",
+            "inverse-on-surface": "#eef1f6",
+            "on-secondary-fixed": "#001d32",
+            "on-tertiary-fixed-variant": "#00468a",
+            "secondary-fixed-dim": "#96ccff",
+            "outline-variant": "#c3c6d1"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "gutter": "1rem",
+            "space-lg": "1.5rem",
+            "gutter-lg": "1.5rem",
+            "space-md": "1rem",
+            "margin-lg": "2rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Inter", "sans-serif"],
+            "label-lg": ["Inter", "sans-serif"],
+            "label-sm": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "headline-sm": ["Inter", "sans-serif"],
+            "headline-xl": ["Inter", "sans-serif"],
+            "body-sm": ["Inter", "sans-serif"],
+            "label-md": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-md": ["Inter", "sans-serif"]
+          },
+          "fontSize": {
+            "headline-lg": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "600" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "label-sm": ["0.6875rem", { "lineHeight": "0.875rem", "letterSpacing": "0.03em", "fontWeight": "600" }],
+            "body-md": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "headline-sm": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }],
+            "headline-xl": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "700" }],
+            "body-sm": ["0.75rem", { "lineHeight": "1rem", "fontWeight": "400" }],
+            "label-md": ["0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex flex-col font-body-md text-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- Desktop Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-surface-container-lowest/95 backdrop-blur-md border-b border-surface-container-high transition-shadow shadow-sm">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<!-- Clinic Brand Anchor -->
+<a class="flex items-center gap-3 group" href="#">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]" data-icon="pets">pets</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary-container tracking-tight">Clínica Veterinaria Plenumsoft</span>
+<span class="font-label-sm text-label-sm text-outline">Atención Médica Veterinaria · Mérida</span>
+</div>
+</a>
+<!-- Quick Links & Actions -->
+<div class="flex items-center gap-4">
+<a class="hidden md:inline-flex text-on-surface-variant hover:text-primary font-label-md text-label-md px-3 py-2 transition-colors" href="#servicios">
+          Servicios
+        </a>
+<a class="hidden md:inline-flex text-on-surface-variant hover:text-primary font-label-md text-label-md px-3 py-2 transition-colors" href="#beneficios">
+          ¿Por qué elegirnos?
+        </a>
+<div class="h-6 w-px bg-surface-container-high hidden md:block"></div>
+<button class="px-4 py-2 border border-outline-variant hover:border-primary text-primary-container font-label-lg text-label-lg rounded-xl hover:bg-surface-container-low transition-colors duration-150 active:scale-95" type="button">
+          Iniciar sesión
+        </button>
+<button class="px-5 py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm hover:shadow transition-all duration-150 active:scale-95 flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="calendar_add_on">calendar_add_on</span>
+<span>Reservar cita</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative overflow-hidden py-16 lg:py-24 border-b border-surface-container-high">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Hero Copy Column -->
+<div class="lg:col-span-7 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="verified">verified</span>
+<span>Cuidado profesional y compasivo para tu mejor amigo</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl lg:text-[2.75rem] lg:leading-[3.25rem] text-primary tracking-tight">
+              Cuidamos a tu mascota como si fuera nuestra
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+              Consulta general, vacunación, estética y profilaxis dental en Mérida, Yucatán. Un equipo certificado y tecnología clínica para su bienestar integral.
+            </p>
+<!-- CTA Actions -->
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<button class="px-6 py-3.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-all duration-150 active:scale-[0.99] flex items-center gap-2.5" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="event">event</span>
+<span>Reservar cita en línea</span>
+</button>
+<a class="px-6 py-3.5 border border-primary-container text-primary-container font-label-lg text-label-lg rounded-xl hover:bg-surface-container-low transition-colors duration-150 active:scale-[0.99] inline-flex items-center gap-2" href="#servicios">
+<span class="material-symbols-outlined text-[20px]" data-icon="medical_services">medical_services</span>
+<span>Ver servicios</span>
+</a>
+</div>
+<!-- Trust Micro-Badges -->
+<div class="pt-6 border-t border-surface-container-high grid grid-cols-3 gap-4">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[22px]" data-icon="schedule">schedule</span>
+<div>
+<p class="font-label-md text-label-md text-primary">Citas puntuales</p>
+<p class="font-body-sm text-body-sm text-outline">Sin tiempos de espera</p>
+</div>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[22px]" data-icon="health_and_safety">health_and_safety</span>
+<div>
+<p class="font-label-md text-label-md text-primary">Protocolos seguros</p>
+<p class="font-body-sm text-body-sm text-outline">Esterilización hospitalaria</p>
+</div>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[22px]" data-icon="location_on">location_on</span>
+<div>
+<p class="font-label-md text-label-md text-primary">Mérida, Yucatán</p>
+<p class="font-body-sm text-body-sm text-outline">Fácil acceso y parking</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Hero Image Column -->
+<div class="lg:col-span-5 relative">
+<div class="relative rounded-2xl overflow-hidden border border-outline-variant shadow-sm bg-surface-container-lowest p-2">
+<div class="aspect-[4/3] rounded-xl overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="A serene and healthy golden retriever dog resting alongside a soft white domestic cat in a clean, modern, and warm veterinary examination clinic. High-key natural daylight illuminates the bright clinical architecture with deep clinical navy accents and sanitized pristine surfaces. The mood is peaceful, safe, and professional, expressing affectionate pet healthcare in a light-mode clinical atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5vAItkRtsHyuJMMYNSta6kb2p3mI2ictMiYs8yl-yStGoxmA5hvncnmodsVH5sfL-iT3JiX5e4D-Ky8WR__u1gHloil1raLklX5BLNtiHWR81c0urD9wG6JLU1S_zQqNBA8cCGqbh2m4jymIN0VlJvFCsAHMvD6uzhSTSB7zB1dIfoqQklCVhsRGrLKqaf08_B1alLOlUzI_HdDZQgmjhahVmE0jS5_9jh5fyhx6m-RZgY77LrcCA">
+</div>
+<!-- Floating Micro-Badge -->
+<div class="absolute bottom-5 left-5 right-5 bg-surface-container-lowest/95 backdrop-blur-md rounded-xl p-3.5 border border-outline-variant/60 shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[24px]" data-icon="ecg_heart">ecg_heart</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Atención Preventiva y Urgencias</p>
+<p class="font-body-sm text-body-sm text-outline">Médicos veterinarios titulados</p>
+</div>
+</div>
+<span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-surface-container text-secondary">
+                  Abierto hoy
+                </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid Section -->
+<section class="py-16 max-w-7xl mx-auto px-6" id="servicios">
+<div class="text-center max-w-2xl mx-auto mb-12 space-y-2">
+<h2 class="font-headline-lg text-headline-lg text-primary">Nuestros Servicios Principales</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Tarifas transparentes, atención de primer nivel y diagnósticos precisos para salvaguardar la vida de tus animales de compañía.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-6 flex flex-col justify-between hover:border-secondary transition-all duration-200 shadow-sm hover:shadow">
+<div class="space-y-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[28px]" data-icon="stethoscope">stethoscope</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Consulta General</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Revisión integral de signos vitales, peso, ojos, oídos y palpación abdominal preventiva.
+              </p>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-surface-container flex items-baseline justify-between">
+<span class="font-headline-md text-headline-md text-primary-container tabular-nums">$350 <span class="font-label-sm text-label-sm text-outline">MXN</span></span>
+<button class="text-secondary hover:text-primary font-label-md text-label-md flex items-center gap-1 group" type="button">
+<span>Agendar</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-6 flex flex-col justify-between hover:border-secondary transition-all duration-200 shadow-sm hover:shadow">
+<div class="space-y-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[28px]" data-icon="vaccines">vaccines</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Vacunación</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Esquemas séricos para cachorros y adultos: Rabia, Múltiple, Giardia y Leucemia Felina.
+              </p>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-surface-container flex items-baseline justify-between">
+<span class="font-headline-md text-headline-md text-primary-container tabular-nums">$250 <span class="font-label-sm text-label-sm text-outline">MXN</span></span>
+<button class="text-secondary hover:text-primary font-label-md text-label-md flex items-center gap-1 group" type="button">
+<span>Agendar</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-6 flex flex-col justify-between hover:border-secondary transition-all duration-200 shadow-sm hover:shadow">
+<div class="space-y-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[28px]" data-icon="soap">soap</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Estética y baño</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Corte de raza, deslanado, baño medicado hipoalergénico, limpieza ótica y corte de uñas.
+              </p>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-surface-container flex items-baseline justify-between">
+<span class="font-headline-md text-headline-md text-primary-container tabular-nums">$300 <span class="font-label-sm text-label-sm text-outline">MXN</span></span>
+<button class="text-secondary hover:text-primary font-label-md text-label-md flex items-center gap-1 group" type="button">
+<span>Agendar</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Service Card 4 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-6 flex flex-col justify-between hover:border-secondary transition-all duration-200 shadow-sm hover:shadow">
+<div class="space-y-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[28px]" data-icon="dentistry">dentistry</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Profilaxis dental</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Limpieza ultrasónica de sarro, pulido de esmalte y prevención de enfermedad periodontal.
+              </p>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-surface-container flex items-baseline justify-between">
+<span class="font-headline-md text-headline-md text-primary-container tabular-nums">$900 <span class="font-label-sm text-label-sm text-outline">MXN</span></span>
+<button class="text-secondary hover:text-primary font-label-md text-label-md flex items-center gap-1 group" type="button">
+<span>Agendar</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- "¿Por qué elegirnos?" Section -->
+<section class="py-16 bg-surface-container-low border-y border-surface-container-high" id="beneficios">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center max-w-xl mx-auto mb-12 space-y-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Innovación y Compromiso</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">¿Por qué elegirnos?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Diseñamos una experiencia digital y presencial ágil para que la salud de tu mascota nunca sea un dolor de cabeza.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Benefit Card 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-8 border border-outline-variant shadow-sm flex flex-col justify-start">
+<div class="w-14 h-14 rounded-xl bg-primary-container text-on-primary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[32px]" data-icon="folder_shared">folder_shared</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Historial clínico digital</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Acceso en línea 24/7 a vacunas, recetas médicas, desparasitaciones y notas clínicas detalladas desde cualquier dispositivo móvil o computadora.
+            </p>
+<div class="mt-6 pt-4 border-t border-surface-container">
+<span class="inline-flex items-center gap-1.5 font-label-sm text-label-sm text-secondary">
+<span class="material-symbols-outlined text-[16px]" data-icon="lock">lock</span>
+<span>Datos protegidos y seguros</span>
+</span>
+</div>
+</div>
+<!-- Benefit Card 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-8 border border-outline-variant shadow-sm flex flex-col justify-start">
+<div class="w-14 h-14 rounded-xl bg-secondary text-on-secondary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[32px]" data-icon="notifications_active">notifications_active</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Recordatorios automatizados</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Alertas oportunas por WhatsApp y correo electrónico para refuerzos de vacunas, tratamientos periódicos contra parásitos y citas de control.
+            </p>
+<div class="mt-6 pt-4 border-t border-surface-container">
+<span class="inline-flex items-center gap-1.5 font-label-sm text-label-sm text-secondary">
+<span class="material-symbols-outlined text-[16px]" data-icon="chat">chat</span>
+<span>Canal directo por WhatsApp</span>
+</span>
+</div>
+</div>
+<!-- Benefit Card 3 -->
+<div class="bg-surface-container-lowest rounded-2xl p-8 border border-outline-variant shadow-sm flex flex-col justify-start">
+<div class="w-14 h-14 rounded-xl bg-tertiary text-on-tertiary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[32px]" data-icon="bolt">bolt</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Reserva rápida en línea</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Agenda tu turno en menos de 2 minutos seleccionando día, hora y médico de preferencia con confirmación instantánea sin llamadas telefónicas.
+            </p>
+<div class="mt-6 pt-4 border-t border-surface-container">
+<span class="inline-flex items-center gap-1.5 font-label-sm text-label-sm text-secondary">
+<span class="material-symbols-outlined text-[16px]" data-icon="timer">timer</span>
+<span>Disponibilidad en tiempo real</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Clinic Quick Contact Strip -->
+<section class="py-12 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-6">
+<div class="rounded-2xl bg-primary-container text-on-primary p-8 md:p-10 flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
+<div class="space-y-1 text-center md:text-left">
+<h3 class="font-headline-lg text-headline-lg">¿Tienes alguna duda sobre la salud de tu mascota?</h3>
+<p class="font-body-md text-body-md text-surface-container-highest">Nuestro equipo veterinario está disponible para asesorarte de manera personalizada.</p>
+</div>
+<div class="flex flex-wrap items-center gap-4 shrink-0">
+<a class="px-5 py-3 bg-surface-container-lowest hover:bg-surface-container text-primary-container font-label-lg text-label-lg rounded-xl flex items-center gap-2 transition-colors" href="https://wa.me/529991234567" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span>Escríbenos por WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Public Landing Page Footer -->
+<footer class="bg-surface-container-lowest border-t border-surface-container-high text-on-surface-variant">
+<div class="max-w-7xl mx-auto px-6 py-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Brand Info -->
+<div class="space-y-4">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]" data-icon="pets">pets</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight">Plenumsoft Veterinaria</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Medicina preventiva, diagnóstico avanzado y estética canina y felina profesional con la calidez que tu compañero merece.
+          </p>
+<div class="pt-2">
+<a class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-surface-container border border-outline-variant hover:border-secondary font-label-sm text-label-sm text-primary transition-colors" href="https://wa.me/529991234567" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-[#28A745]" data-icon="forum">forum</span>
+<span>Escríbenos por WhatsApp</span>
+</a>
+</div>
+</div>
+<!-- Location & Contact -->
+<div class="space-y-3">
+<h4 class="font-headline-sm text-headline-sm text-primary">Ubicación y Contacto</h4>
+<div class="space-y-2.5">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-outline text-[20px] shrink-0 mt-0.5" data-icon="pin_drop">pin_drop</span>
+<span class="font-body-sm text-body-sm">Calle 21 #124, Mérida, Yucatán</span>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-outline text-[20px] shrink-0" data-icon="call">call</span>
+<a class="font-body-sm text-body-sm hover:text-primary transition-colors" href="tel:+529991234567">+52 (999) 123-4567</a>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-outline text-[20px] shrink-0" data-icon="mail">mail</span>
+<span class="font-body-sm text-body-sm">contacto@plenumsoftvet.mx</span>
+</div>
+</div>
+</div>
+<!-- Horarios de Atención -->
+<div class="space-y-3">
+<h4 class="font-headline-sm text-headline-sm text-primary">Horario de Atención</h4>
+<div class="space-y-2">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-outline text-[20px] shrink-0 mt-0.5" data-icon="schedule">schedule</span>
+<div>
+<p class="font-label-md text-label-md text-primary">Lunes a sábado</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">9:00 – 17:00</p>
+</div>
+</div>
+<div class="p-3 bg-surface-container-low rounded-xl border border-surface-container mt-2">
+<p class="font-label-sm text-label-sm text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary" data-icon="emergency">emergency</span>
+<span>Guardia de Urgencias</span>
+</p>
+<p class="font-body-sm text-body-sm text-outline mt-0.5">Previa llamada telefónica 24 hrs</p>
+</div>
+</div>
+</div>
+<!-- Legal & Secondary Navigation -->
+<div class="space-y-3">
+<h4 class="font-headline-sm text-headline-sm text-primary">Enlaces de Interés</h4>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li>
+<a class="hover:text-primary transition-colors flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-[16px] text-outline" data-icon="chevron_right">chevron_right</span>
+<span>Aviso de privacidad</span>
+</a>
+</li>
+<li>
+<a class="hover:text-primary transition-colors flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-[16px] text-outline" data-icon="chevron_right">chevron_right</span>
+<span>Términos y condiciones</span>
+</a>
+</li>
+<li>
+<a class="hover:text-primary transition-colors flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-[16px] text-outline" data-icon="chevron_right">chevron_right</span>
+<span>Portal de Pacientes (Login)</span>
+</a>
+</li>
+<li>
+<a class="hover:text-primary transition-colors flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-[16px] text-outline" data-icon="chevron_right">chevron_right</span>
+<span>Preguntas frecuentes</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+<!-- Copyright Bar -->
+<div class="pt-8 mt-8 border-t border-surface-container flex flex-col md:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-outline">
+<p>© 2025 Clínica Veterinaria Plenumsoft. Todos los derechos reservados. Mérida, Yucatán, México.</p>
+<div class="flex items-center gap-6">
+<span class="inline-flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-[#28A745]"></span>
+<span>Sistema Operativo en Línea</span>
+</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

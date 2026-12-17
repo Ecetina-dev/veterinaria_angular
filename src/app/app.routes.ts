@@ -4,6 +4,11 @@ import {PortalShell} from './layout/portal-shell';
 
 export const routes: Routes = [
   {
+    path: '',
+    pathMatch: 'full',
+    loadComponent: () => import('./pages/public/landing').then((m) => m.LandingPage),
+  },
+  {
     path: 'auth',
     children: [
       {
@@ -36,11 +41,6 @@ export const routes: Routes = [
     component: PortalShell,
     canActivate: [authGuard],
     children: [
-      {
-        path: '',
-        redirectTo: 'inicio',
-        pathMatch: 'full',
-      },
       {
         path: 'inicio',
         loadComponent: () => import('./pages/portal/home').then((m) => m.HomePage),
@@ -92,6 +92,6 @@ export const routes: Routes = [
   },
   {
     path: '**',
-    redirectTo: 'inicio',
+    redirectTo: '',
   },
 ];

@@ -9,7 +9,7 @@ import {
 import {isPlatformBrowser} from '@angular/common';
 import {HttpClient, HttpErrorResponse} from '@angular/common/http';
 import {FormBuilder, ReactiveFormsModule, Validators} from '@angular/forms';
-import {Router, RouterLink} from '@angular/router';
+import {ActivatedRoute, Router, RouterLink} from '@angular/router';
 import {MatIconModule} from '@angular/material/icon';
 import {ClinicStore} from '../../services/clinic-store';
 import {PrivacyModal} from '../../components/privacy-modal';
@@ -30,6 +30,15 @@ interface AuthUserResponse {
   };
 }
 
+const ALLOWED_REDIRECT_PATHS = new Set([
+  '/inicio',
+  '/reservar-cita',
+  '/mascotas',
+  '/mis-citas',
+  '/pagos',
+  '/perfil',
+]);
+
 @Component({
   selector: 'app-login',
   imports: [ReactiveFormsModule, RouterLink, MatIconModule, PrivacyModal],
@@ -38,13 +47,20 @@ interface AuthUserResponse {
     <div
       class="relative bg-surface text-on-surface min-h-screen flex flex-col justify-center items-center px-4 sm:px-8 py-12 antialiased transition-colors duration-150"
     >
-      <div class="absolute top-4 right-4 sm:top-6 sm:right-8">
+      <div class="absolute top-4 left-4 right-4 sm:top-6 sm:left-8 sm:right-8 flex items-center justify-between gap-3">
+        <a
+          routerLink="/"
+          class="h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container hover:text-on-surface text-xs font-semibold inline-flex items-center gap-1.5 transition-colors whitespace-nowrap"
+        >
+          <mat-icon class="text-[18px]" aria-hidden="true">arrow_back</mat-icon>
+          <span>Volver al inicio</span>
+        </a>
         <button
           type="button"
           (click)="store.toggleTheme()"
           [attr.aria-pressed]="store.isDarkMode()"
           [attr.aria-label]="store.isDarkMode() ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'"
-          class="h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container hover:text-on-surface text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
+          class="h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container hover:text-on-surface text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer whitespace-nowrap"
         >
           <mat-icon class="text-[18px]">
             {{ store.isDarkMode() ? 'light_mode' : 'dark_mode' }}
@@ -300,6 +316,7 @@ export class LoginPage {
   private readonly destroyRef = inject(DestroyRef);
   private readonly http = inject(HttpClient);
   private readonly fb = inject(FormBuilder);
+  private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   protected readonly store = inject(ClinicStore);
 
@@ -377,7 +394,7 @@ export class LoginPage {
           this.store.syncAuthenticatedUser(res.user);
           await this.store.syncWorkspace();
           this.store.showToast(`Bienvenida, ${res.user.fullName}`);
-          this.router.navigate(['/inicio']);
+          this.navigateAfterAuth();
         },
         error: (err: HttpErrorResponse) => {
           this.submitting.set(false);
@@ -454,7 +471,7 @@ export class LoginPage {
             this.store.syncAuthenticatedUser(status.user);
             await this.store.syncWorkspace();
             this.store.showToast(`Sesión iniciada con Google como ${status.user.fullName}`);
-            this.router.navigate(['/inicio']);
+            this.navigateAfterAuth();
           } else if (!silentIfUnconnected) {
             this.errorMsg.set('No se detectó la sesión de Google. Intenta nuevamente.');
           }
@@ -468,13 +485,23 @@ export class LoginPage {
       .subscribe({
         next: () => {
           this.store.loginDemo();
-          this.router.navigate(['/inicio']);
+          this.navigateAfterAuth();
         },
         error: () => {
           this.store.loginDemo();
-          this.router.navigate(['/inicio']);
+          this.navigateAfterAuth();
         },
       });
+  }
+
+  private navigateAfterAuth(): void {
+    const params = this.route.snapshot.queryParamMap;
+    const requested = params.get('redirect') ?? '';
+    const target = ALLOWED_REDIRECT_PATHS.has(requested) ? requested : '/inicio';
+    const service = params.get('service');
+    void this.router.navigate([target], {
+      queryParams: service && target === '/reservar-cita' ? {service} : undefined,
+    });
   }
 
   private stopPolling(): void {
