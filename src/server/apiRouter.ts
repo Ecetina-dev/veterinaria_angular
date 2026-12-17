@@ -468,7 +468,7 @@ export function attachClinicEnterpriseMiddleware(app: express.Express): void {
       capabilities: {
         awsDynamoDb: isAwsDynamoConfigured(),
         awsSes: Boolean(isAwsDynamoConfigured() && process.env['AWS_SES_FROM_EMAIL']?.trim()),
-        awsSns: Boolean(isAwsDynamoConfigured() && process.env['AWS_SNS_ENABLED']?.trim() === 'true'),
+        awsSns: false,
         awsS3: Boolean(isAwsDynamoConfigured() && process.env['AWS_S3_BUCKET']?.trim()),
         stripeLive: Boolean(process.env['STRIPE_SECRET_KEY']?.trim()),
         stripeWebhook: Boolean(process.env['STRIPE_WEBHOOK_SECRET']?.trim()),

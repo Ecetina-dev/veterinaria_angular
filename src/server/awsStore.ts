@@ -109,7 +109,7 @@ interface ItemDoc {
 }
 
 function getAwsTableName(): string {
-  return process.env['AWS_DYNAMODB_TABLE']?.trim() || 'vetcare_enterprise_prod';
+  return 'vetcare_enterprise_prod';
 }
 
 export function isAwsDynamoConfigured(): boolean {
@@ -126,10 +126,16 @@ class AwsClinicDataStore {
   private tableVerified = false;
   private writeQueue: Promise<unknown> = Promise.resolve();
   private localCache: Map<string, ItemDoc> | null = null;
+  private localStorePathOverride: string | null = null;
+
+  setLocalStorePath(filePath: string | null): void {
+    this.localStorePathOverride = filePath;
+    this.localCache = null;
+  }
 
   private getLocalStorePath(): string {
     return (
-      process.env['AWS_LOCAL_STORE_PATH']?.trim() ||
+      this.localStorePathOverride ||
       path.resolve(process.cwd(), '.data', 'vetcare-dynamodb-store.json')
     );
   }

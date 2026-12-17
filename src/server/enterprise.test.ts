@@ -6,7 +6,6 @@ import express from 'express';
 import Stripe from 'stripe';
 
 const TEST_STORE_FILE = path.join(os.tmpdir(), `vetcare-enterprise-test-${Date.now()}.json`);
-process.env['AWS_LOCAL_STORE_PATH'] = TEST_STORE_FILE;
 delete process.env['AWS_ACCESS_KEY_ID'];
 delete process.env['AWS_SECRET_ACCESS_KEY'];
 delete process.env['AWS_REGION'];
@@ -14,6 +13,7 @@ delete process.env['STRIPE_SECRET_KEY'];
 delete process.env['STRIPE_WEBHOOK_SECRET'];
 
 import {attachClinicEnterpriseMiddleware} from './apiRouter';
+import {awsStore} from './awsStore';
 import {clearRateLimitBuckets} from './securityMiddleware';
 
 async function startTestServer(): Promise<{baseUrl: string; close: () => Promise<void>}> {
@@ -43,6 +43,7 @@ describe('Enterprise AWS Veterinary API & Security Suite', () => {
   let sessionCookie = '';
 
   beforeAll(async () => {
+    awsStore.setLocalStorePath(TEST_STORE_FILE);
     clearRateLimitBuckets();
     const srv = await startTestServer();
     baseUrl = srv.baseUrl;
@@ -56,6 +57,7 @@ describe('Enterprise AWS Veterinary API & Security Suite', () => {
 
   afterAll(async () => {
     if (closeServer) await closeServer();
+    awsStore.setLocalStorePath(null);
     await fs.rm(TEST_STORE_FILE, {force: true});
     delete process.env['STRIPE_SECRET_KEY'];
     delete process.env['STRIPE_WEBHOOK_SECRET'];

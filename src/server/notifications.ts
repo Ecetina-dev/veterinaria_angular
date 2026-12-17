@@ -1,6 +1,5 @@
 import crypto from 'node:crypto';
 import {SESClient, SendEmailCommand} from '@aws-sdk/client-ses';
-import {PublishCommand, SNSClient} from '@aws-sdk/client-sns';
 import {awsStore, type NotificationLogRecord, type StoredUserRecord} from './awsStore';
 import {resolveTenant} from './clinicCatalog';
 
@@ -73,29 +72,12 @@ async function sendEmailViaAwsOrProvider(params: {
   return {channel: 'sandbox', status: 'logged'};
 }
 
-async function sendSmsViaAwsSns(params: {
+async function sendSmsViaAwsSns(_params: {
   phone10: string;
   message: string;
 }): Promise<{channel: 'aws-sns' | 'sandbox'; status: 'sent' | 'logged'; messageId?: string}> {
-  const awsCreds = getAwsCredentials();
-  const snsEnabled = process.env['AWS_SNS_ENABLED']?.trim().toLowerCase() === 'true';
-  if (!awsCreds || !snsEnabled || !/^\d{10}$/.test(params.phone10)) {
-    return {channel: 'sandbox', status: 'logged'};
-  }
-
-  try {
-    const sns = new SNSClient(awsCreds);
-    const result = await sns.send(
-      new PublishCommand({
-        PhoneNumber: `+52${params.phone10}`,
-        Message: params.message.slice(0, 160),
-      }),
-    );
-    return {channel: 'aws-sns', status: 'sent', messageId: result.MessageId};
-  } catch (err) {
-    console.error('AWS SNS SMS error:', err);
-    return {channel: 'sandbox', status: 'logged'};
-  }
+  void _params;
+  return {channel: 'sandbox', status: 'logged'};
 }
 
 export async function dispatchPasswordResetNotification(params: {
